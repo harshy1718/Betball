@@ -156,6 +156,7 @@ staking:                    # docs/adr/0006-staking-policy.md
   golden_cs:                # correct-score golden bar (22 Nov 2026): back the likeliest score when
     leagues: [E0, I1, SP1, D1, F1]  # all five since 25 Nov (Harsh): no prices exist to test any
     lo: 0.12                # its chance is 12%+. UNPROVEN: no historical correct-score prices exist.
+                            # Adjusted (calibrated) chance since 1 Dec 2026, ADR 0031.
     min_odds:               # per league: break-even = 1 / how often it came in, 2020-26 (rounded up)
       SP1: 6.3              # 15.9% of 1,773
       I1: 6.8               # 14.8% of 1,398

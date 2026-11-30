@@ -55,7 +55,7 @@ export default function Golden() {
                       {g.kind === "cs" ? `${g.call} score` : g.call}
                     </span>
                     <span>
-                      {g.title}: {pct(g.p)} chance
+                      {g.title}: {pct(g.p)} {g.kind === "cs" ? "chance" : "chance before adjustment"}
                     </span>
                     <span className="muted small">Why it’s golden: {g.rule}.</span>
                   </div>

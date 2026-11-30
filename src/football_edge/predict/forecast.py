@@ -82,8 +82,8 @@ def forecast(model: DixonColes, fixtures: pd.DataFrame, top_scores: int = 3) -> 
     calibrated = getattr(model, "calibration", None) is not None
     for k in range(len(fixtures)):
         m = model.score_matrix(float(lam[k]), float(mu[k]))
-        # the uncalibrated grid: for the log's raw chances and for the golden bars, which
-        # were searched on raw chances (betting/golden.py: unadjusted)
+        # the uncalibrated grid: for the log's raw chances and for the match-winner and
+        # over/under golden bars, which were searched on raw chances (betting/golden.py)
         r = model.raw_score_matrix(float(raw_lam[k]), float(raw_mu[k])) if calibrated else m
         r_top = int(np.argmax(r))
         order = np.argsort(m, axis=None)[::-1][:top_scores]

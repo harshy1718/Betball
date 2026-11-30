@@ -51,7 +51,7 @@ def test_golden_bars_stay_in_their_leagues():
     assert list(golden.cs_picks(fc, 0.12, ["E0"])["league"]) == ["E0"]
 
 
-def test_golden_bars_use_the_unadjusted_chances_they_were_searched_on():
+def test_winner_bar_unadjusted_score_bar_adjusted():
     import pandas as pd
 
     from football_edge.betting import golden
@@ -63,7 +63,9 @@ def test_golden_bars_use_the_unadjusted_chances_they_were_searched_on():
                        "raw_top_score": ["1-0"], "raw_top_score_p": [0.115]})  # fmt: skip
     g = golden.golden_picks(fc, {"leagues": ["E0"], "lo": 0.60, "hi": 0.64})
     assert len(g) == 1 and g.iloc[0]["prob"] == 0.61  # 66% calibrated would be outside
-    assert golden.cs_picks(fc, 0.12).empty  # raw 11.5% misses the bar; calibrated 12.5% would not
+    # ADR 0031: the score bar reads the adjusted grid (12.5% 1-1), not the raw one (11.5% 1-0)
+    cp = golden.cs_picks(fc, 0.12)
+    assert list(cp["pick"]) == ["1-1"] and cp.iloc[0]["prob"] == 0.125
 
 
 def test_correct_score_bar_has_a_minimum_price_per_league():

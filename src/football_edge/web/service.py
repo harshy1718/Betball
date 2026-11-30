@@ -185,7 +185,7 @@ class NoxService:
         ):
             out.append({
                 "kind": "cs", "title": "Correct score", "call": str(score), "p": score_p,
-                "rule": f"the likeliest score's unadjusted chance clears the "
+                "rule": f"the likeliest score's chance clears the "
                         f"{float(cs.get('lo', 0.12)):.0%} bar; take only at "
                         f"{golden.cs_min_odds(cs, lg):.2f} or more in {league}",
             })  # fmt: skip

@@ -35,8 +35,9 @@ def cs_min_odds(cs: dict[str, Any] | None, league: str) -> float:
 
 def unadjusted(fc: pd.DataFrame, cols: list[str]) -> np.ndarray:
     """The model's chances BEFORE calibration (raw_* columns) where the forecast has them.
-    Every golden window was searched on these (reports/window_both_above_50*), so a bar must be
-    checked on the same scale; calibration (ADR 0020) moves chances by a few points."""
+    The match-winner and over/under windows were searched on these
+    (reports/window_both_above_50*), so a bar must be checked on the same scale; calibration
+    (ADR 0020) moves chances by a few points."""
     raw = [f"raw_{c}" for c in cols]
     out = fc[cols].to_numpy(float).copy()
     if all(c in fc for c in raw):
@@ -116,12 +117,13 @@ def flags(f: pd.Series, st: dict[str, Any]) -> dict[str, str]:
         if len(g):
             lo, hi = winner_window(gb, str(f["league"]))
             out["win"] = (
-                f"⭐ {g.iloc[0]['label']} {float(g.iloc[0]['prob']):.0%} (bar {_pct(lo, hi)})"
+                f"⭐ {g.iloc[0]['label']} {float(g.iloc[0]['prob']):.0%} before adjustment "
+                f"(bar {_pct(lo, hi)})"
             )
     if go and "p_over25" in f:
         g = ou_picks(row, go)
         if len(g):
-            out["ou"] = f"⭐ {g.iloc[0]['label']} {float(g.iloc[0]['prob']):.0%}"
+            out["ou"] = f"⭐ {g.iloc[0]['label']} {float(g.iloc[0]['prob']):.0%} before adjustment"
     cs_ok = cs and (not cs.get("leagues") or str(f.get("league")) in set(cs["leagues"]))
     score, score_p = top_score(f)
     if cs_ok and score_p is not None and score_p >= float(cs.get("lo", 0.12)):
@@ -131,20 +133,23 @@ def flags(f: pd.Series, st: dict[str, Any]) -> dict[str, str]:
 
 
 def top_score(f: pd.Series) -> tuple[str | None, float | None]:
-    """The likeliest score and its chance, before calibration when the forecast has it."""
-    if "raw_top_score_p" in f and pd.notna(f["raw_top_score_p"]):
-        return str(f["raw_top_score"]), float(f["raw_top_score_p"])
+    """The likeliest score and its chance, on the ADJUSTED (calibrated) grid: the same score and
+    number the site's score chart shows (ADR 0031). Falls back to the raw grid only when the
+    forecast has no calibrated column."""
     if "top_score_p" in f and pd.notna(f["top_score_p"]):
         return str(f["top_score"]), float(f["top_score_p"])
+    if "raw_top_score_p" in f and pd.notna(f["raw_top_score_p"]):
+        return str(f["raw_top_score"]), float(f["raw_top_score_p"])
     return None, None
 
 
 def cs_picks(fc: pd.DataFrame, lo: float, leagues: list[str] | None = None) -> pd.DataFrame:
     """Correct-score golden bar: fixtures whose single likeliest score has probability >= lo
-    (only in `leagues`, when given). Uses the chances before calibration, as searched."""
-    raw = "raw_top_score_p" in fc and fc["raw_top_score_p"].notna().all()
-    scores = fc["raw_top_score" if raw else "top_score"].to_numpy()
-    probs = fc["raw_top_score_p" if raw else "top_score_p"].to_numpy(float)
+    (only in `leagues`, when given). Uses the ADJUSTED chances since 1 Dec 2026 (ADR 0031), so the
+    pick always matches the site's score chart; the 12% bar was never price-tested on either."""
+    adj = "top_score_p" in fc and fc["top_score_p"].notna().all()
+    scores = fc["top_score" if adj else "raw_top_score"].to_numpy()
+    probs = fc["top_score_p" if adj else "raw_top_score_p"].to_numpy(float)
     out = pd.DataFrame({
         "league": fc["league"].to_numpy(), "date": pd.to_datetime(fc["date"]).to_numpy(),
         "home": fc["home"].to_numpy(), "away": fc["away"].to_numpy(),

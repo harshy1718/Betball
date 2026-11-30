@@ -44,6 +44,16 @@ def test_correct_score_bar(tmp_path):
     assert "break-even price 2.00" in golden.scoreboard(log, "Correct-score bar")
 
 
+def test_correct_score_bar_uses_adjusted_chances():
+    """ADR 0031: the golden score is the adjusted grid's top score, the one the site charts."""
+    fc = _fc()
+    fc["top_score"], fc["top_score_p"] = ["1-1", "1-1", "2-0"], [0.143, 0.11, 0.125]
+    fc["raw_top_score"], fc["raw_top_score_p"] = ["1-0", "1-0", "2-0"], [0.169, 0.13, 0.11]
+    cp = golden.cs_picks(fc, 0.12)
+    assert list(cp["pick"]) == ["1-1", "2-0"] and list(cp["prob"]) == [0.143, 0.125]
+    assert golden.top_score(fc.iloc[0]) == ("1-1", 0.143)
+
+
 def test_set_price(tmp_path):
     fc = _fc()
     fc["top_score"], fc["top_score_p"] = ["1-0", "2-0", "0-1"], [0.13, 0.11, 0.125]

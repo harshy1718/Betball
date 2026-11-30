@@ -757,6 +757,19 @@ def _promoted_spread(args: argparse.Namespace) -> None:
     print(text)
 
 
+def _tennis_check(args: argparse.Namespace) -> None:
+    """ADR 0030: surface Elo for tour-level tennis against a ranking baseline and the market."""
+    from football_edge.tennis.data import load
+    from football_edge.tennis.evaluate import report
+
+    cfg = load_config(args.config)
+    text, _ = report(load(cfg.raw_dir / "tennis"))
+    out = cfg.reports_dir / "tennis"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "elo_check.md").write_text(text, encoding="utf-8")
+    print(text)
+
+
 def _diagnose(args: argparse.Namespace) -> None:
     """Where the live model misses: residual checks on walk-forward predictions."""
     import pandas as pd
@@ -1640,6 +1653,9 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("promoted-spread", help="promoted teams and goal spread (0026, 0027)")
     p.set_defaults(func=_promoted_spread)
+
+    p = sub.add_parser("tennis-check", help="tennis surface Elo test (ADR 0030)")
+    p.set_defaults(func=_tennis_check)
 
     p = sub.add_parser("diagnose", help="where the live model misses (residual checks)")
     p.set_defaults(func=_diagnose)
