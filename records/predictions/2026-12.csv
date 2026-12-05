@@ -17330,3 +17330,639 @@ taken_at,match_id,league,kickoff_utc,home_key,away_key,market,sel,line,p,confide
 2026-12-04T18:44:06Z,sp1-20261209-vallecano-ath-bilbao,SP1,2026-12-09T19:00:00+00:00,Vallecano,Ath Bilbao,cards,under,4.5,0.5134,High,True,0.5216,3a523edeb0b9+dirty,995dbe53d689fb78,6c2eea86cc085944
 2026-12-04T18:44:06Z,sp1-20261209-vallecano-ath-bilbao,SP1,2026-12-09T19:00:00+00:00,Vallecano,Ath Bilbao,cards,over,5.5,0.3288,High,True,0.3172,3a523edeb0b9+dirty,995dbe53d689fb78,6c2eea86cc085944
 2026-12-04T18:44:06Z,sp1-20261209-vallecano-ath-bilbao,SP1,2026-12-09T19:00:00+00:00,Vallecano,Ath Bilbao,cards,under,5.5,0.6712,High,True,0.6828,3a523edeb0b9+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,1x2,home,,0.5822,High,True,0.5635,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,1x2,draw,,0.2584,High,True,0.2618,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,1x2,away,,0.1594,High,True,0.1747,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,dc,1X,,0.8406,High,True,0.8253,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,dc,X2,,0.4178,High,True,0.4365,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,dc,12,,0.7416,High,True,0.7382,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ou25,over,2.5,0.4730,High,True,0.4170,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ou25,under,2.5,0.5270,High,True,0.5830,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,btts,yes,,0.4736,High,True,0.4304,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,btts,no,,0.5264,High,True,0.5696,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,over,0.5,0.9140,High,True,0.8993,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,under,0.5,0.0860,High,True,0.1007,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,over,1.5,0.7348,High,True,0.6856,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,under,1.5,0.2652,High,True,0.3144,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,over,3.5,0.2611,High,True,0.2107,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,under,3.5,0.7389,High,True,0.7893,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,over,4.5,0.1195,High,True,0.0896,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,under,4.5,0.8805,High,True,0.9104,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,over,0.5,0.8269,High,True,0.7948,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,under,0.5,0.1731,High,True,0.2052,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,over,1.5,0.5222,High,True,0.4698,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,under,1.5,0.4778,High,True,0.5302,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,over,2.5,0.2576,High,True,0.2125,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,under,2.5,0.7424,High,True,0.7875,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,over,0.5,0.5607,High,True,0.5348,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,under,0.5,0.4393,High,True,0.4652,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,over,1.5,0.1970,High,True,0.1788,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,under,1.5,0.8030,High,True,0.8212,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,over,2.5,0.0493,High,True,0.0426,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,under,2.5,0.9507,High,True,0.9574,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,home-1.5,,0.3379,High,True,0.3054,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,away+1.5,,0.6621,High,True,0.6946,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,away-1.5,,0.0498,High,True,0.0527,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,home+1.5,,0.9502,High,True,0.9473,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,home-2.5,,0.1560,High,True,0.1294,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,away+2.5,,0.8440,High,True,0.8706,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,away-2.5,,0.0115,High,True,0.0116,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hcp,home+2.5,,0.9885,High,True,0.9884,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,wtn,home,,0.3533,High,True,0.3644,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,wtn,away,,0.0871,High,True,0.1045,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,oddeven,odd,,0.4751,Low,False,0.4849,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,oddeven,even,,0.5249,Low,False,0.5151,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,over,5.5,0.0481,High,True,0.0327,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,goals,under,5.5,0.9519,High,True,0.9673,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,over,3.5,0.1026,High,True,0.0766,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_goals,under,3.5,0.8974,High,True,0.9234,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,over,3.5,0.0095,High,True,0.0078,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_goals,under,3.5,0.9905,High,True,0.9922,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,exact,0,,0.0860,High,True,0.1007,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,exact,1,,0.1793,High,True,0.2137,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,exact,2,,0.2618,High,True,0.2686,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,exact,3,,0.2119,Low,False,0.2062,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,exact,4,,0.1416,High,True,0.1211,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,exact,5,,0.0713,High,True,0.0569,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,exact,6+,,0.0481,High,True,0.0327,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,range,0-1,,0.2652,High,True,0.3144,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,range,2-3,,0.4737,High,True,0.4749,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,range,4-5,,0.2129,High,True,0.1780,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,margin,home1,,0.2443,High,True,0.2580,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,margin,home2,,0.1819,High,True,0.1760,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,margin,home3+,,0.1560,High,True,0.1294,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,margin,away1,,0.1096,High,True,0.1220,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,margin,away2,,0.0383,High,True,0.0411,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,margin,away3+,,0.0115,High,True,0.0116,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_exact,0,,0.1731,High,True,0.2052,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_exact,1,,0.3048,High,True,0.3250,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_exact,2,,0.2645,High,True,0.2574,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,home_exact,3+,,0.2576,High,True,0.2125,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cs_home,yes,,0.4393,High,True,0.4652,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cs_home,no,,0.5607,High,True,0.5348,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_exact,0,,0.4393,High,True,0.4652,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_exact,1,,0.3637,High,True,0.3560,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_exact,2,,0.1477,High,True,0.1362,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,away_exact,3+,,0.0493,High,True,0.0426,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cs_away,yes,,0.1731,High,True,0.2052,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cs_away,no,,0.8269,High,True,0.7948,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_btts,home-yes,,0.2289,High,True,0.1990,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_btts,home-no,,0.3533,High,True,0.3644,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_ou,home-over,,0.3425,High,True,0.2979,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_ou,home-under,,0.2397,High,True,0.2656,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_btts,draw-yes,,0.1724,High,True,0.1611,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_btts,draw-no,,0.0860,High,True,0.1007,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_ou,draw-over,,0.0500,High,True,0.0402,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_ou,draw-under,,0.2084,High,True,0.2217,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_btts,away-yes,,0.0723,High,True,0.0702,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_btts,away-no,,0.0871,High,True,0.1045,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_ou,away-over,,0.0805,High,True,0.0789,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,res_ou,away-under,,0.0789,High,True,0.0957,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ou_btts,over-yes,,0.3512,High,True,0.3094,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ou_btts,over-no,,0.1218,High,True,0.1076,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ou_btts,under-yes,,0.1224,High,True,0.1210,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ou_btts,under-no,,0.4046,High,True,0.4621,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,dnb,home,,0.7851,Medium,True,0.7634,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,home-1,,0.4472,Medium,True,0.4117,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,home+1,,0.9440,High,True,0.9400,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,home-2,,0.1907,High,True,0.1571,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,home+2,,0.9881,High,True,0.9879,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,home-3,,0.0655,High,True,0.0487,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,home+3,,0.9979,High,True,0.9980,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,dnb,away,,0.2149,Medium,True,0.2366,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,away-1,,0.0560,High,True,0.0600,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,away+1,,0.5528,Medium,True,0.5883,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,away-2,,0.0119,High,True,0.0121,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,away+2,,0.8093,High,True,0.8429,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,away-3,,0.0021,High,True,0.0020,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,ahc,away+3,,0.9345,High,True,0.9513,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,atot,over,2,0.6407,High,True,0.5701,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,atot,under,2,0.3593,High,True,0.4299,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,atot,over,3,0.3313,High,True,0.2655,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,atot,under,3,0.6687,High,True,0.7345,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,atot,over,4,0.1392,High,True,0.1019,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,atot,under,4,0.8608,High,True,0.8981,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fh1x2,home,,0.4233,High,True,0.3990,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fh1x2,draw,,0.4194,High,True,0.4424,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fh1x2,away,,0.1573,High,True,0.1586,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhgoals,over,0.5,0.6805,High,True,0.6486,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhgoals,under,0.5,0.3195,High,True,0.3514,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhgoals,over,1.5,0.3206,High,True,0.2832,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhgoals,under,1.5,0.6794,High,True,0.7168,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhgoals,over,2.5,0.1102,High,True,0.0895,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhgoals,under,2.5,0.8898,High,True,0.9105,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhbtts,yes,,0.1690,High,True,0.1478,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,fhbtts,no,,0.8310,High,True,0.8522,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,sh1x2,home,,0.4691,High,True,0.4449,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,sh1x2,draw,,0.3661,High,True,0.3866,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,sh1x2,away,,0.1647,High,True,0.1685,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shgoals,over,0.5,0.7558,High,True,0.7260,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shgoals,under,0.5,0.2442,High,True,0.2740,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shgoals,over,1.5,0.4190,High,True,0.3750,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shgoals,under,1.5,0.5810,High,True,0.6250,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shgoals,over,2.5,0.1731,High,True,0.1430,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shgoals,under,2.5,0.8269,High,True,0.8570,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shbtts,yes,,0.2304,High,True,0.2033,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,shbtts,no,,0.7696,High,True,0.7967,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,H/H,,0.3676,High,True,0.3472,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,H/D,,0.0461,High,True,0.0426,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,H/A,,0.0096,High,True,0.0093,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,D/H,,0.1892,High,True,0.1937,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,D/D,,0.1663,High,True,0.1767,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,D/A,,0.0639,High,True,0.0720,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,A/H,,0.0254,High,True,0.0226,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,A/D,,0.0461,High,True,0.0426,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,htft,A/A,,0.0858,High,True,0.0934,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hsh,first,,0.2969,Low,False,0.2962,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hsh,second,,0.4252,Low,False,0.4186,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,hsh,equal,,0.2778,High,True,0.2852,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,bh_home,yes,,0.3371,High,True,0.2960,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,bh_home,no,,0.6629,High,True,0.7040,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,bh_away,yes,,0.1109,High,True,0.1000,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,bh_away,no,,0.8891,High,True,0.9000,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,score,1-0,,0.1246,Low,False,0.1459,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,score,1-1,,0.1224,Low,False,0.1210,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,score,2-0,,0.1151,Low,False,0.1197,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cards,over,3.5,0.5089,High,True,0.4931,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cards,under,3.5,0.4911,High,True,0.5069,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cards,over,4.5,0.3285,High,True,0.3102,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cards,under,4.5,0.6715,High,True,0.6898,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cards,over,5.5,0.1915,High,True,0.1748,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,d1-20261211-hamburg-schalke-04,D1,2026-12-11T19:30:00+00:00,Hamburg,Schalke 04,cards,under,5.5,0.8085,High,True,0.8252,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,1x2,home,,0.3087,High,True,0.3217,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,1x2,draw,,0.2892,High,True,0.2754,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,1x2,away,,0.4021,High,True,0.4029,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,dc,1X,,0.5979,High,True,0.5971,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,dc,X2,,0.6913,High,True,0.6783,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,dc,12,,0.7108,High,True,0.7246,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ou25,over,2.5,0.4952,High,True,0.4763,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ou25,under,2.5,0.5048,High,True,0.5237,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,btts,yes,,0.5533,High,True,0.5287,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,btts,no,,0.4467,High,True,0.4713,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,over,0.5,0.9204,High,True,0.9184,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,under,0.5,0.0796,High,True,0.0816,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,over,1.5,0.7531,High,True,0.7342,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,under,1.5,0.2469,High,True,0.2658,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,over,3.5,0.2814,High,True,0.2594,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,under,3.5,0.7186,High,True,0.7406,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,over,4.5,0.1321,High,True,0.1196,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,under,4.5,0.8679,High,True,0.8804,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,over,0.5,0.7103,High,True,0.6997,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,under,0.5,0.2897,High,True,0.3003,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,over,1.5,0.3480,High,True,0.3385,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,under,1.5,0.6520,High,True,0.6615,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,over,2.5,0.1264,High,True,0.1212,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,under,2.5,0.8736,High,True,0.8788,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,over,0.5,0.7634,High,True,0.7474,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,under,0.5,0.2366,High,True,0.2526,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,over,1.5,0.4190,High,True,0.3998,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,under,1.5,0.5810,High,True,0.6002,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,over,2.5,0.1740,High,True,0.1607,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,under,2.5,0.8260,High,True,0.8393,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,home-1.5,,0.1329,High,True,0.1367,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,away+1.5,,0.8671,High,True,0.8633,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,away-1.5,,0.1958,High,True,0.1904,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,home+1.5,,0.8042,High,True,0.8096,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,home-2.5,,0.0441,High,True,0.0445,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,away+2.5,,0.9559,High,True,0.9555,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,away-2.5,,0.0745,High,True,0.0699,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hcp,home+2.5,,0.9255,High,True,0.9301,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,wtn,home,,0.1571,High,True,0.1710,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,wtn,away,,0.2101,High,True,0.2187,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,oddeven,odd,,0.4728,Low,False,0.4857,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,oddeven,even,,0.5272,Low,False,0.5143,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,over,5.5,0.0551,High,True,0.0475,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,goals,under,5.5,0.9449,High,True,0.9525,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,over,3.5,0.0362,High,True,0.0340,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_goals,under,3.5,0.9638,High,True,0.9660,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,over,3.5,0.0575,High,True,0.0510,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_goals,under,3.5,0.9425,High,True,0.9490,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,exact,0,,0.0796,High,True,0.0816,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,exact,1,,0.1674,High,True,0.1842,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,exact,2,,0.2579,High,True,0.2580,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,exact,3,,0.2139,Low,False,0.2168,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,exact,4,,0.1492,High,True,0.1398,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,exact,5,,0.0770,High,True,0.0721,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,exact,6+,,0.0551,High,True,0.0475,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,range,0-1,,0.2469,High,True,0.2658,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,range,2-3,,0.4717,High,True,0.4748,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,range,4-5,,0.2262,High,True,0.2119,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,margin,home1,,0.1758,High,True,0.1850,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,margin,home2,,0.0888,High,True,0.0922,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,margin,home3+,,0.0441,High,True,0.0445,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,margin,away1,,0.2063,High,True,0.2124,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,margin,away2,,0.1213,High,True,0.1206,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,margin,away3+,,0.0745,High,True,0.0699,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_exact,0,,0.2897,High,True,0.3003,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_exact,1,,0.3623,High,True,0.3613,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_exact,2,,0.2216,High,True,0.2173,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,home_exact,3+,,0.1264,High,True,0.1212,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cs_home,yes,,0.2366,High,True,0.2526,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cs_home,no,,0.7634,High,True,0.7474,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_exact,0,,0.2366,High,True,0.2526,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_exact,1,,0.3444,High,True,0.3476,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_exact,2,,0.2450,High,True,0.2391,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,away_exact,3+,,0.1740,High,True,0.1607,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cs_away,yes,,0.2897,High,True,0.3003,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cs_away,no,,0.7103,High,True,0.6997,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_btts,home-yes,,0.1516,High,True,0.1507,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_btts,home-no,,0.1571,High,True,0.1710,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_ou,home-over,,0.1811,High,True,0.1813,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_ou,home-under,,0.1276,High,True,0.1404,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_btts,draw-yes,,0.2096,High,True,0.1938,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_btts,draw-no,,0.0796,High,True,0.0816,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_ou,draw-over,,0.0720,High,True,0.0626,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_ou,draw-under,,0.2172,High,True,0.2128,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_btts,away-yes,,0.1920,High,True,0.1842,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_btts,away-no,,0.2101,High,True,0.2187,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_ou,away-over,,0.2421,High,True,0.2324,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,res_ou,away-under,,0.1600,High,True,0.1705,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ou_btts,over-yes,,0.4156,High,True,0.3974,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ou_btts,over-no,,0.0796,High,True,0.0789,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ou_btts,under-yes,,0.1376,High,True,0.1313,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ou_btts,under-no,,0.3672,High,True,0.3925,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,dnb,home,,0.4343,Medium,True,0.4440,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,home-1,,0.1612,High,True,0.1677,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,home+1,,0.7533,High,True,0.7582,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,home-2,,0.0484,High,True,0.0490,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,home+2,,0.9152,High,True,0.9206,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,home-3,,0.0122,High,True,0.0121,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,home+3,,0.9756,High,True,0.9781,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,dnb,away,,0.5657,Medium,True,0.5560,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,away-1,,0.2467,High,True,0.2418,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,away+1,,0.8388,High,True,0.8323,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,away-2,,0.0848,High,True,0.0794,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,away+2,,0.9516,High,True,0.9510,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,away-3,,0.0244,High,True,0.0219,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,ahc,away+3,,0.9878,High,True,0.9879,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,atot,over,2,0.6673,High,True,0.6418,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,atot,under,2,0.3327,High,True,0.3582,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,atot,over,3,0.3579,High,True,0.3312,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,atot,under,3,0.6421,High,True,0.6688,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,atot,over,4,0.1553,High,True,0.1390,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,atot,under,4,0.8447,High,True,0.8610,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fh1x2,home,,0.2537,High,True,0.2551,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fh1x2,draw,,0.4294,High,True,0.4345,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fh1x2,away,,0.3169,High,True,0.3104,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhgoals,over,0.5,0.6890,High,True,0.6784,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhgoals,under,0.5,0.3110,High,True,0.3216,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhgoals,over,1.5,0.3305,High,True,0.3159,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhgoals,under,1.5,0.6695,High,True,0.6841,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhgoals,over,2.5,0.1158,High,True,0.1073,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhgoals,under,2.5,0.8842,High,True,0.8927,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhbtts,yes,,0.1999,High,True,0.1883,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,fhbtts,no,,0.8001,High,True,0.8117,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,sh1x2,home,,0.2813,High,True,0.2843,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,sh1x2,draw,,0.3769,High,True,0.3795,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,sh1x2,away,,0.3419,High,True,0.3362,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shgoals,over,0.5,0.7707,High,True,0.7615,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shgoals,under,0.5,0.2293,High,True,0.2385,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shgoals,over,1.5,0.4410,High,True,0.4240,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shgoals,under,1.5,0.5590,High,True,0.5760,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shgoals,over,2.5,0.1889,High,True,0.1765,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shgoals,under,2.5,0.8111,High,True,0.8235,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shbtts,yes,,0.2798,High,True,0.2645,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,shbtts,no,,0.7202,High,True,0.7355,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,H/H,,0.1748,High,True,0.1816,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,H/D,,0.0558,High,True,0.0513,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,H/A,,0.0230,High,True,0.0222,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,D/H,,0.1140,High,True,0.1205,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,D/D,,0.1757,High,True,0.1711,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,D/A,,0.1397,High,True,0.1429,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,A/H,,0.0198,High,True,0.0197,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,A/D,,0.0577,High,True,0.0530,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,htft,A/A,,0.2394,High,True,0.2378,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hsh,first,,0.2919,Low,False,0.2943,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hsh,second,,0.4351,Low,False,0.4356,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,hsh,equal,,0.2731,High,True,0.2701,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,bh_home,yes,,0.2075,High,True,0.2012,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,bh_home,no,,0.7925,High,True,0.7988,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,bh_away,yes,,0.2582,High,True,0.2445,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,bh_away,no,,0.7418,High,True,0.7555,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,score,1-1,,0.1376,Low,False,0.1313,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,score,0-1,,0.0906,Low,False,0.0987,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,score,1-2,,0.0859,Low,False,0.0864,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cards,over,3.5,0.5799,High,True,0.6069,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cards,under,3.5,0.4201,High,True,0.3931,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cards,over,4.5,0.3847,High,True,0.4126,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cards,under,4.5,0.6153,High,True,0.5874,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cards,over,5.5,0.2258,High,True,0.2489,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,f1-20261211-auxerre-toulouse,F1,2026-12-11T19:45:00+00:00,Auxerre,Toulouse,cards,under,5.5,0.7742,High,True,0.7511,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,1x2,home,,0.3040,High,True,0.3219,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,1x2,draw,,0.2562,High,True,0.2300,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,1x2,away,,0.4398,High,True,0.4480,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,dc,1X,,0.5602,High,True,0.5520,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,dc,X2,,0.6960,High,True,0.6781,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,dc,12,,0.7438,High,True,0.7700,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ou25,over,2.5,0.6292,High,True,0.6725,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ou25,under,2.5,0.3708,High,True,0.3275,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,btts,yes,,0.6525,Low,True,0.6776,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,btts,no,,0.3475,Low,True,0.3224,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,over,0.5,0.9542,High,True,0.9645,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,under,0.5,0.0458,High,True,0.0355,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,over,1.5,0.8424,High,True,0.8645,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,under,1.5,0.1576,High,True,0.1355,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,over,3.5,0.4133,High,True,0.4557,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,under,3.5,0.5867,High,True,0.5443,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,over,4.5,0.2296,High,True,0.2678,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,under,4.5,0.7704,High,True,0.7322,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,over,0.5,0.7719,High,True,0.7938,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,under,0.5,0.2281,High,True,0.2062,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,over,1.5,0.4315,High,True,0.4682,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,under,1.5,0.5685,High,True,0.5318,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,over,2.5,0.1821,High,True,0.2111,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,under,2.5,0.8179,High,True,0.7889,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,over,0.5,0.8349,High,True,0.8483,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,under,0.5,0.1651,High,True,0.1517,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,over,1.5,0.5341,High,True,0.5622,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,under,1.5,0.4659,High,True,0.4378,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,over,2.5,0.2659,High,True,0.2924,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,under,2.5,0.7341,High,True,0.7076,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,home-1.5,,0.1422,High,True,0.1562,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,away+1.5,,0.8578,High,True,0.8438,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,away-1.5,,0.2407,High,True,0.2493,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,home+1.5,,0.7593,High,True,0.7507,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,home-2.5,,0.0528,High,True,0.0609,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,away+2.5,,0.9472,High,True,0.9391,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,away-2.5,,0.1067,High,True,0.1133,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hcp,home+2.5,,0.8933,High,True,0.8867,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,wtn,home,,0.1194,High,True,0.1162,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,wtn,away,,0.1824,High,True,0.1707,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,oddeven,odd,,0.4779,Low,False,0.4910,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,oddeven,even,,0.5221,Low,False,0.5090,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,over,5.5,0.1138,High,True,0.1377,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,goals,under,5.5,0.8862,High,True,0.8623,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,over,3.5,0.0610,High,True,0.0759,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_goals,under,3.5,0.9390,High,True,0.9241,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,over,3.5,0.1069,High,True,0.1229,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_goals,under,3.5,0.8931,High,True,0.8771,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,exact,0,,0.0458,High,True,0.0355,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,exact,1,,0.1118,High,True,0.0999,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,exact,2,,0.2132,High,True,0.1920,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,exact,3,,0.2159,Low,False,0.2169,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,exact,4,,0.1838,High,True,0.1878,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,exact,5,,0.1158,High,True,0.1301,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,exact,6+,,0.1138,High,True,0.1377,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,range,0-1,,0.1576,High,True,0.1355,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,range,2-3,,0.4291,High,True,0.4089,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,range,4-5,,0.2996,High,True,0.3179,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,margin,home1,,0.1618,High,True,0.1657,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,margin,home2,,0.0893,High,True,0.0953,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,margin,home3+,,0.0528,High,True,0.0609,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,margin,away1,,0.1991,High,True,0.1988,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,margin,away2,,0.1340,High,True,0.1360,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,margin,away3+,,0.1067,High,True,0.1133,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_exact,0,,0.2281,High,True,0.2062,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_exact,1,,0.3404,High,True,0.3256,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_exact,2,,0.2494,High,True,0.2570,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,home_exact,3+,,0.1821,High,True,0.2111,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cs_home,yes,,0.1651,High,True,0.1517,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cs_home,no,,0.8349,High,True,0.8483,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_exact,0,,0.1651,High,True,0.1517,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_exact,1,,0.3007,High,True,0.2861,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_exact,2,,0.2682,High,True,0.2698,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,away_exact,3+,,0.2659,High,True,0.2924,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cs_away,yes,,0.2281,High,True,0.2062,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cs_away,no,,0.7719,High,True,0.7938,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_btts,home-yes,,0.1846,High,True,0.2058,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_btts,home-no,,0.1194,High,True,0.1162,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_ou,home-over,,0.2142,High,True,0.2378,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_ou,home-under,,0.0898,High,True,0.0842,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_btts,draw-yes,,0.2104,High,True,0.1945,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_btts,draw-no,,0.0458,High,True,0.0355,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_ou,draw-over,,0.0971,High,True,0.0971,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_ou,draw-under,,0.1591,High,True,0.1329,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_btts,away-yes,,0.2574,High,True,0.2773,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_btts,away-no,,0.1824,High,True,0.1707,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_ou,away-over,,0.3179,High,True,0.3376,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,res_ou,away-under,,0.1219,High,True,0.1104,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ou_btts,over-yes,,0.5392,High,True,0.5802,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ou_btts,over-no,,0.0900,High,True,0.0923,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ou_btts,under-yes,,0.1133,High,True,0.0974,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ou_btts,under-no,,0.2575,High,True,0.2301,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,dnb,home,,0.4087,Medium,True,0.4181,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,home-1,,0.1696,High,True,0.1873,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,home+1,,0.6995,Medium,True,0.6889,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,home-2,,0.0580,High,True,0.0673,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,home+2,,0.8768,High,True,0.8689,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,home-3,,0.0168,High,True,0.0206,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,home+3,,0.9578,High,True,0.9537,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,dnb,away,,0.5913,Medium,True,0.5819,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,away-1,,0.3005,Medium,True,0.3111,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,away+1,,0.8304,High,True,0.8127,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,away-2,,0.1232,High,True,0.1311,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,away+2,,0.9420,High,True,0.9327,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,away-3,,0.0422,High,True,0.0463,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,ahc,away+3,,0.9832,High,True,0.9794,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,atot,over,2,0.7997,High,True,0.8323,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,atot,under,2,0.2003,High,True,0.1677,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,atot,over,3,0.5271,High,True,0.5818,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,atot,under,3,0.4729,High,True,0.4182,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,atot,over,4,0.2813,High,True,0.3298,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,atot,under,4,0.7187,High,True,0.6702,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fh1x2,home,,0.2653,High,True,0.2763,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fh1x2,draw,,0.3827,High,True,0.3662,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fh1x2,away,,0.3520,High,True,0.3575,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhgoals,over,0.5,0.7565,High,True,0.7783,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhgoals,under,0.5,0.2435,High,True,0.2217,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhgoals,over,1.5,0.4163,High,True,0.4463,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhgoals,under,1.5,0.5837,High,True,0.5537,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhgoals,over,2.5,0.1718,High,True,0.1936,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhgoals,under,2.5,0.8282,High,True,0.8064,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhbtts,yes,,0.2591,Medium,True,0.2794,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,fhbtts,no,,0.7409,Medium,True,0.7206,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,sh1x2,home,,0.2871,High,True,0.2986,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,sh1x2,draw,,0.3300,High,True,0.3140,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,sh1x2,away,,0.3828,High,True,0.3874,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shgoals,over,0.5,0.8381,High,True,0.8570,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shgoals,under,0.5,0.1619,High,True,0.1430,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shgoals,over,1.5,0.5502,High,True,0.5829,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shgoals,under,1.5,0.4498,High,True,0.4171,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shgoals,over,2.5,0.2800,High,True,0.3110,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shgoals,under,2.5,0.7200,High,True,0.6890,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shbtts,yes,,0.3630,Medium,True,0.3876,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,shbtts,no,,0.6370,Medium,True,0.6124,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,H/H,,0.1755,High,True,0.1878,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,H/D,,0.0585,High,True,0.0547,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,H/A,,0.0313,High,True,0.0338,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,D/H,,0.1041,High,True,0.1070,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,D/D,,0.1384,High,True,0.1199,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,D/A,,0.1402,High,True,0.1393,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,A/H,,0.0244,High,True,0.0272,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,A/D,,0.0593,High,True,0.0554,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,htft,A/A,,0.2684,High,True,0.2748,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hsh,first,,0.2924,Low,False,0.2967,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hsh,second,,0.4673,Low,False,0.4782,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,hsh,equal,,0.2402,High,True,0.2251,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,bh_home,yes,,0.2656,High,True,0.2931,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,bh_home,no,,0.7344,High,True,0.7069,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,bh_away,yes,,0.3443,High,True,0.3672,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,bh_away,no,,0.6557,High,True,0.6328,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,score,1-1,,0.1133,Low,False,0.0974,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,score,1-2,,0.0882,Low,False,0.0878,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,score,2-1,,0.0720,Low,False,0.0735,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cards,over,3.5,0.5194,High,True,0.5172,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cards,under,3.5,0.4806,High,True,0.4828,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cards,over,4.5,0.3261,High,True,0.3238,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cards,under,4.5,0.6739,High,True,0.6762,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cards,over,5.5,0.1803,High,True,0.1784,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,i1-20261211-udinese-frosinone,I1,2026-12-11T19:45:00+00:00,Udinese,Frosinone,cards,under,5.5,0.8197,High,True,0.8216,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,1x2,home,,0.4120,High,True,0.4208,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,1x2,draw,,0.2802,High,True,0.2622,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,1x2,away,,0.3079,High,True,0.3170,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,dc,1X,,0.6921,High,True,0.6830,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,dc,X2,,0.5880,High,True,0.5792,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,dc,12,,0.7198,High,True,0.7378,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ou25,over,2.5,0.5306,High,True,0.5286,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ou25,under,2.5,0.4694,High,True,0.4714,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,btts,yes,,0.5799,High,True,0.5683,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,btts,no,,0.4201,High,True,0.4317,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,over,0.5,0.9306,High,True,0.9333,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,under,0.5,0.0694,High,True,0.0667,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,over,1.5,0.7786,High,True,0.7729,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,under,1.5,0.2214,High,True,0.2271,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,over,3.5,0.3138,High,True,0.3063,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,under,3.5,0.6862,High,True,0.6937,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,over,4.5,0.1543,High,True,0.1511,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,under,4.5,0.8457,High,True,0.8489,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,over,0.5,0.7834,High,True,0.7792,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,under,0.5,0.2166,High,True,0.2208,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,over,1.5,0.4487,High,True,0.4457,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,under,1.5,0.5513,High,True,0.5543,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,over,2.5,0.1957,High,True,0.1938,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,under,2.5,0.8043,High,True,0.8062,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,over,0.5,0.7271,High,True,0.7223,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,under,0.5,0.2729,High,True,0.2777,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,over,1.5,0.3693,High,True,0.3666,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,under,1.5,0.6307,High,True,0.6334,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,over,2.5,0.1397,High,True,0.1386,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,under,2.5,0.8603,High,True,0.8614,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,home-1.5,,0.2073,High,True,0.2100,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,away+1.5,,0.7927,High,True,0.7900,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,away-1.5,,0.1357,High,True,0.1389,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,home+1.5,,0.8643,High,True,0.8611,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,home-2.5,,0.0823,High,True,0.0825,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,away+2.5,,0.9177,High,True,0.9175,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,away-2.5,,0.0464,High,True,0.0472,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hcp,home+2.5,,0.9536,High,True,0.9528,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,wtn,home,,0.2035,High,True,0.2109,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,wtn,away,,0.1472,High,True,0.1541,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,oddeven,odd,,0.4743,Low,False,0.4873,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,oddeven,even,,0.5257,Low,False,0.5127,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,over,5.5,0.0674,High,True,0.0644,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,goals,under,5.5,0.9326,High,True,0.9356,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,over,3.5,0.0682,High,True,0.0670,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_goals,under,3.5,0.9318,High,True,0.9330,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,over,3.5,0.0417,High,True,0.0413,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_goals,under,3.5,0.9583,High,True,0.9587,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,exact,0,,0.0694,High,True,0.0667,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,exact,1,,0.1521,High,True,0.1604,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,exact,2,,0.2479,High,True,0.2443,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,exact,3,,0.2168,Low,False,0.2224,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,exact,4,,0.1595,High,True,0.1552,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,exact,5,,0.0868,High,True,0.0867,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,exact,6+,,0.0674,High,True,0.0644,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,range,0-1,,0.2214,High,True,0.2271,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,range,2-3,,0.4648,High,True,0.4667,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,range,4-5,,0.2463,High,True,0.2419,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,margin,home1,,0.2047,High,True,0.2109,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,margin,home2,,0.1250,High,True,0.1275,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,margin,home3+,,0.0823,High,True,0.0825,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,margin,away1,,0.1722,High,True,0.1781,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,margin,away2,,0.0893,High,True,0.0918,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,margin,away3+,,0.0464,High,True,0.0472,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_exact,0,,0.2166,High,True,0.2208,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_exact,1,,0.3347,High,True,0.3335,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_exact,2,,0.2529,High,True,0.2519,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,home_exact,3+,,0.1957,High,True,0.1938,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cs_home,yes,,0.2729,High,True,0.2777,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cs_home,no,,0.7271,High,True,0.7223,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_exact,0,,0.2729,High,True,0.2777,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_exact,1,,0.3578,High,True,0.3558,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_exact,2,,0.2297,High,True,0.2279,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,away_exact,3+,,0.1397,High,True,0.1386,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cs_away,yes,,0.2166,High,True,0.2208,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cs_away,no,,0.7834,High,True,0.7792,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_btts,home-yes,,0.2085,High,True,0.2099,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_btts,home-no,,0.2035,High,True,0.2109,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_ou,home-over,,0.2616,High,True,0.2637,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_ou,home-under,,0.1504,High,True,0.1571,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_btts,draw-yes,,0.2108,High,True,0.1954,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_btts,draw-no,,0.0694,High,True,0.0667,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_ou,draw-over,,0.0786,High,True,0.0714,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_ou,draw-under,,0.2016,High,True,0.1908,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_btts,away-yes,,0.1606,High,True,0.1629,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_btts,away-no,,0.1472,High,True,0.1541,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_ou,away-over,,0.1904,High,True,0.1935,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,res_ou,away-under,,0.1174,High,True,0.1235,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ou_btts,over-yes,,0.4477,High,True,0.4442,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ou_btts,over-no,,0.0829,High,True,0.0844,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ou_btts,under-yes,,0.1322,High,True,0.1241,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ou_btts,under-no,,0.3372,High,True,0.3473,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,dnb,home,,0.5723,High,True,0.5703,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,home-1,,0.2606,High,True,0.2661,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,home+1,,0.8361,High,True,0.8309,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,home-2,,0.0940,High,True,0.0945,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,home+2,,0.9490,High,True,0.9480,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,home-3,,0.0284,High,True,0.0281,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,home+3,,0.9866,High,True,0.9865,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,dnb,away,,0.4277,High,True,0.4297,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,away-1,,0.1639,High,True,0.1691,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,away+1,,0.7394,High,True,0.7339,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,away-2,,0.0510,High,True,0.0520,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,away+2,,0.9060,High,True,0.9055,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,away-3,,0.0134,High,True,0.0135,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,ahc,away+3,,0.9716,High,True,0.9719,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,atot,over,2,0.7056,High,True,0.6995,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,atot,under,2,0.2944,High,True,0.3005,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,atot,over,3,0.4007,High,True,0.3938,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,atot,under,3,0.5993,High,True,0.6062,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,atot,over,4,0.1835,High,True,0.1788,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,atot,under,4,0.8165,High,True,0.8212,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fh1x2,home,,0.3264,High,True,0.3269,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fh1x2,draw,,0.4183,High,True,0.4169,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fh1x2,away,,0.2553,High,True,0.2562,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhgoals,over,0.5,0.7047,High,True,0.7034,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhgoals,under,0.5,0.2953,High,True,0.2966,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhgoals,over,1.5,0.3489,High,True,0.3452,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhgoals,under,1.5,0.6511,High,True,0.6548,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhgoals,over,2.5,0.1270,High,True,0.1246,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhgoals,under,2.5,0.8730,High,True,0.8754,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhbtts,yes,,0.2122,High,True,0.2076,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,fhbtts,no,,0.7878,High,True,0.7924,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,sh1x2,home,,0.3524,High,True,0.3539,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,sh1x2,draw,,0.3628,High,True,0.3595,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,sh1x2,away,,0.2848,High,True,0.2866,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shgoals,over,0.5,0.7914,High,True,0.7909,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shgoals,under,0.5,0.2086,High,True,0.2091,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shgoals,over,1.5,0.4723,High,True,0.4680,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shgoals,under,1.5,0.5277,High,True,0.5320,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shgoals,over,2.5,0.2131,High,True,0.2097,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shgoals,under,2.5,0.7869,High,True,0.7903,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shbtts,yes,,0.3031,High,True,0.2967,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,shbtts,no,,0.6969,High,True,0.7033,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,H/H,,0.2465,High,True,0.2511,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,H/D,,0.0586,High,True,0.0542,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,H/A,,0.0213,High,True,0.0216,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,D/H,,0.1405,High,True,0.1445,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,D/D,,0.1652,High,True,0.1558,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,D/A,,0.1126,High,True,0.1165,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,A/H,,0.0250,High,True,0.0252,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,A/D,,0.0563,High,True,0.0521,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,htft,A/A,,0.1740,High,True,0.1789,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hsh,first,,0.2886,Low,False,0.2919,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hsh,second,,0.4479,Low,False,0.4513,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,hsh,equal,,0.2635,High,True,0.2568,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,bh_home,yes,,0.2794,High,True,0.2772,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,bh_home,no,,0.7206,High,True,0.7228,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,bh_away,yes,,0.2215,High,True,0.2198,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,bh_away,no,,0.7785,High,True,0.7802,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,score,1-1,,0.1322,Low,False,0.1241,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,score,2-1,,0.0875,Low,False,0.0896,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,score,1-0,,0.0829,Low,False,0.0872,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cards,over,3.5,0.7260,High,True,0.7658,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cards,under,3.5,0.2740,High,True,0.2342,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cards,over,4.5,0.5647,High,True,0.6108,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cards,under,4.5,0.4353,High,True,0.3892,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cards,over,5.5,0.4056,High,True,0.4492,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
+2026-12-05T07:50:22Z,sp1-20261211-elche-sevilla,SP1,2026-12-11T20:00:00+00:00,Elche,Sevilla,cards,under,5.5,0.5944,High,True,0.5508,ef7449749024+dirty,995dbe53d689fb78,6c2eea86cc085944
