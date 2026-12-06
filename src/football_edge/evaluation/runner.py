@@ -31,6 +31,8 @@ _RESULT_COLS = [
     "AY",
     "HR",
     "AR",
+    "HXG",  # expected goals (ADR 0032)
+    "AXG",
 ]
 
 

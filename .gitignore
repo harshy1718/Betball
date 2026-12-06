@@ -39,3 +39,6 @@ reports/replay/slips.parquet
 reports/referee_cards/losses.parquet
 reports/replay/**/slips.parquet
 data/raw/tennis/
+reports/challenger/xg/*.parquet
+data/raw/understat_archive/*.rds
+data/raw/oddspapi/*/

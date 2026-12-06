@@ -41,7 +41,16 @@ models:
     no_crowd_start: "2020-06-01"
     no_crowd_end: "2021-05-31"
     min_promoted_matches: 5
-    shots_weight: 0.25      # 0 = goals only, 1 = shots on target only; tuned on 2018-19, locked
+    shots_weight: 0.0       # ADR 0032 (6 Dec 2026): xG replaces shots. Was 0.25 (tuned 2018-19)
+    xg_weight: 0.5          # ADR 0032: learn from goals 50% + xG-based goals 50%; tuned 2018-19
+  dixon_coles_shots:        # the model before ADR 0032 (live until 6 Dec 2026), kept for comparison
+    xi: 0.0025
+    ridge: 1.0
+    max_goals: 10
+    no_crowd_start: "2020-06-01"
+    no_crowd_end: "2021-05-31"
+    min_promoted_matches: 5
+    shots_weight: 0.25
   dixon_coles_h2h:          # dixon_coles + head-to-head (ADR 0005); nothing retuned
     xi: 0.0025              # time decay per day (half-life ~9 months); tuned on 2018-19, locked
     ridge: 1.0              # pull of team ratings towards their prior; tuned on 2018-19, locked
@@ -139,6 +148,7 @@ staking:                    # docs/adr/0006-staking-policy.md
   confidence: model         # model = our own probabilities only (Harsh's choice, 21 Nov 2026);
                             # market = the margin-free market probability when prices exist
   golden_bar:               # match-winner golden bar (Harsh, 22 Nov 2026): the model's favourite
+    paused: true            # off since 6 Dec 2026: ADR 0033 found no window that beats luck
     leagues: [E0, I1, SP1]  # Bundesliga/Ligue 1: no window beat luck (reports/golden_check)
                             # every bar is checked on the UNADJUSTED chance, as searched
     lo: 0.60                # inside its league's window. UNPROVEN: windows from
@@ -149,6 +159,7 @@ staking:                    # docs/adr/0006-staking-policy.md
       SP1: [0.60, 0.64]
     log_path: bets/golden_bar.csv
   golden_ou:                # over/under 2.5 golden bar (Harsh, 22 Nov 2026): Premier League only,
+    paused: true            # off since 6 Dec 2026: ADR 0033 found no window that beats luck
     leagues: [E0]           # the model's over/under pick at 51-56%. UNPROVEN and it LOST on
     lo: 0.51                # 2026/27 so far (51-53%: -23% on 18; 52-56%: -4.9% on 29). Review at
     hi: 0.56                # 100 settled picks; drop if still losing.
@@ -244,6 +255,14 @@ tracking:                   # live prediction log and scorecard (docs/tracking.m
     min_class_n: 100        # ... and 100+ past calls in total. Since calibration (ADR 0020):
                             # favourites at 65%+ and over/under 2.5 at 65%+
 
+xg:                         # ADR 0032: live xG = Understat archive to 2024/25, FotMob x scale after
+  fotmob_from: 2025         # first season (start year) taken from FotMob
+  scale:                    # Understat / FotMob xG totals, 2023/24-2024/25 (fixed by ADR 0032)
+    E0: 1.1067
+    I1: 1.1171
+    SP1: 1.1051
+    D1: 1.1130
+    F1: 1.1004
 calibration:                # ADR 0020: goals and cards calibration, fitted on earlier seasons only
   enabled: true             # false = raw model numbers everywhere
   path: reports/calibration/calibration.json  # written by `football-edge calibrate`; only maps

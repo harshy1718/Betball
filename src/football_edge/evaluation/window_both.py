@@ -22,6 +22,7 @@ def leagues_in(m: pd.DataFrame) -> dict[str, str | None]:
     label = "All three leagues" if len(present) == 3 else f"All {len(present)} leagues"
     return {label: None, **{NAMES[lg]: lg for lg in present}}
 MARKETS = {"1x2": "Match winner", "ou25": "Over/under 2.5"}
+NEED: tuple[int, int] | None = None  # (search, unseen) minimum bets; None = the 0014 rule
 
 
 def _scan_all(c: pd.DataFrame) -> pd.DataFrame:
@@ -48,7 +49,8 @@ def both(m: pd.DataFrame, market: str, league: str | None,
     t = a.merge(b, on=["lo", "hi"], how="inner")
     need = 200 if league is None else 100
     # the unseen period has 3 seasons against the search period's 5 (4 when calibrated)
-    t = t[(t["bets_s"] >= need) & (t["bets_u"] >= need * 0.6)]
+    need_s, need_u = NEED if NEED else (need, need * 0.6)
+    t = t[(t["bets_s"] >= need_s) & (t["bets_u"] >= need_u)]
     t["worse"] = t[["roi_s", "roi_u"]].min(axis=1)
     t["all_roi"] = (t["roi_s"] * t["bets_s"] + t["roi_u"] * t["bets_u"]) / (
         t["bets_s"] + t["bets_u"]

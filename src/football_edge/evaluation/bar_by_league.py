@@ -12,6 +12,7 @@ from football_edge.evaluation.window_both import leagues_in
 from football_edge.markets.price_edge import bootstrap_roi
 
 LEVEL = 1 - 0.05 / 8
+MIN_BETS: int | None = None  # None = the 0014 rule (200 all leagues, 100 one league)
 LEAGUES = {"All three leagues": None, "Premier League": "E0", "Serie A": "I1", "La Liga": "SP1"}
 MARKETS = {"1x2": "Match winner", "ou25": "Over/under 2.5"}
 
@@ -24,7 +25,7 @@ def search(m: pd.DataFrame, market: str, league: str | None, seed: int = 0) -> d
     sub = m if league is None else m[m["league"] == league]
     disc = sub[sub["season"].between(*ws.DISCOVERY)]
     hold = sub[sub["season"].between(*ws.HOLDOUT)]
-    ws.MIN_BETS = 200 if league is None else 100
+    ws.MIN_BETS = MIN_BETS or (200 if league is None else 100)
     try:
         c_disc, c_hold = ws.candidates(disc, market), ws.candidates(hold, market)
         grid = ws.scan(c_disc).sort_values("roi", ascending=False)

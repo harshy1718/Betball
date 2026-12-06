@@ -93,7 +93,7 @@
     "season": 2026,
     "rows": 99,
     "sha256": "d60cd350e9fede6878951e710f14ee9bb6c26f3e8958e90dfdc63ad7254ea348",
-    "original_name": "D1_2026_20261130.csv"
+    "original_name": "D1_2026_20261206.csv"
   },
   {
     "file": "E0_2015.csv",
@@ -187,9 +187,9 @@
     "file": "E0_2026.csv",
     "league": "E0",
     "season": 2026,
-    "rows": 120,
-    "sha256": "2d43c5eaa6a398f74c050463d3f87ebb5527ac1f6f1c675af3a2e8c5da7df058",
-    "original_name": "E0_2026_20261130.csv"
+    "rows": 130,
+    "sha256": "4ebfb0d47637d4c890b0cf4c7680054532120a09f6c15a6989bbd58ca5f387e4",
+    "original_name": "E0_2026_20261206.csv"
   },
   {
     "file": "F1_2015.csv",
@@ -285,7 +285,7 @@
     "season": 2026,
     "rows": 108,
     "sha256": "a7c43bb18d77933e77cdb38b248626908ae1080212dd85d09a8123eb6364f0e7",
-    "original_name": "F1_2026_20261130.csv"
+    "original_name": "F1_2026_20261206.csv"
   },
   {
     "file": "I1_2015.csv",
@@ -379,9 +379,9 @@
     "file": "I1_2026.csv",
     "league": "I1",
     "season": 2026,
-    "rows": 128,
-    "sha256": "34dd5b3e347014e964cc6a88124bea6a4aa13ce7f2fbfac4aa102447a12c1bf8",
-    "original_name": "I1_2026_20261130.csv"
+    "rows": 130,
+    "sha256": "e996b9bf57361aadbbabe7d173202f713e20d549808664cb81d18a88af1f416c",
+    "original_name": "I1_2026_20261206.csv"
   },
   {
     "file": "SP1_2015.csv",
@@ -475,8 +475,8 @@
     "file": "SP1_2026.csv",
     "league": "SP1",
     "season": 2026,
-    "rows": 138,
-    "sha256": "a2335943ab3a9ce19e5e8b0d8dadc24dc61419f4a2f03d26c76ddc511247c78c",
-    "original_name": "SP1_2026_20261130.csv"
+    "rows": 141,
+    "sha256": "8aecd4b8f7c615b06dd32e31436fbb6393a5512f3833fe5102499590847243bc",
+    "original_name": "SP1_2026_20261206.csv"
   }
 ]

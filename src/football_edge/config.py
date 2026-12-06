@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -48,6 +48,7 @@ class Config:
     trader: dict[str, Any]
     tracking: dict[str, Any]
     calibration: dict[str, Any]
+    xg: dict[str, Any] = field(default_factory=dict)  # ADR 0032: live xG sources and scale
 
     @property
     def matches_path(self) -> Path:
@@ -91,4 +92,5 @@ def load_config(path: str | Path | None = None, root: Path | None = None) -> Con
         trader=dict(raw.get("trader") or {}),
         tracking=dict(raw.get("tracking") or {}),
         calibration=dict(raw.get("calibration") or {}),
+        xg=dict(raw.get("xg") or {}),
     )

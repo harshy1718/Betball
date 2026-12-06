@@ -80,6 +80,8 @@ def golden_picks(fc: pd.DataFrame, gb: dict[str, Any]) -> pd.DataFrame:
     leagues = set(gb.get("leagues") or [])  # golden bars only where they were set up
     if leagues:
         keep = [k and lg in leagues for k, lg in zip(keep, out["league"], strict=True)]
+    if gb.get("paused"):  # ADR 0032/0033: being searched again on the xG model
+        keep = [False] * len(out)
     return out[keep].reset_index(drop=True)
 
 
@@ -103,6 +105,8 @@ def ou_picks(fc: pd.DataFrame, go: dict[str, Any]) -> pd.DataFrame:
     keep = (out["prob"] >= lo) & (out["prob"] < hi)
     if leagues:
         keep &= out["league"].isin(leagues)
+    if go.get("paused"):  # ADR 0032/0033: being searched again on the xG model
+        keep &= False
     return out[keep].reset_index(drop=True)
 
 

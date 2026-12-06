@@ -681,6 +681,115 @@ def _league_check(args: argparse.Namespace) -> None:
     print(text)
 
 
+def _xg_download(args: argparse.Namespace) -> None:
+    """ADR 0032: download Understat match xG and report how many of our matches it covers."""
+    from football_edge.data import understat
+
+    cfg = load_config(args.config)
+    raw = cfg.raw_dir / "understat"
+    leagues = args.leagues.split(",") if args.leagues else None
+    try:
+        if args.archive:
+            lines = understat.download_archive(cfg.raw_dir / "understat_archive", args.force)
+        else:
+            lines = understat.download(raw, leagues, args.first, force=args.force)
+        for line in lines:
+            print(line)
+    except understat.UnderstatError as e:
+        raise SystemExit(f"download failed: {e}") from e
+    _, cover = understat.xg_table(understat.read_sources(cfg.raw_dir), load_matches(cfg))
+    print(f"xG for {cover['with_xg']:,} of {cover['matches']:,} played matches since 2014/15 "
+          f"({cover['coverage']:.1%}); by league {cover['by_league']}")  # fmt: skip
+    if cover["unmatched_names"]:
+        print("Understat names not matched: " + ", ".join(cover["unmatched_names"]))
+
+
+def _build_xg(args: argparse.Namespace) -> None:
+    """ADR 0032: rebuild data/processed/xg.parquet from the Understat archive and FotMob."""
+    from football_edge.data import xg
+
+    cfg = load_config(args.config)
+    import pandas as pd
+
+    _, rep = xg.build(cfg, pd.read_parquet(cfg.matches_path))
+    cov = rep["coverage_by_season"]
+    print(f"xG table: {rep['rows']:,} matches; coverage by season: "
+          + ", ".join(f"{s}: {v:.1%}" for s, v in cov.items()))  # fmt: skip
+
+
+def _golden_search(args: argparse.Namespace) -> None:
+    """ADR 0033: golden bars on the xG model's calibrated chances."""
+    import json
+
+    import pandas as pd
+
+    from football_edge.evaluation import golden_search
+    from football_edge.evaluation.prob_bar import load_prices
+    from football_edge.models.calibration import calibrate_goals_walk_forward
+
+    cfg = load_config(args.config)
+    ev = cfg.reports_dir / "evaluation" / "dixon_coles"
+    rho = _current_rho(cfg) if args.rho is None else args.rho
+    allp = pd.concat([pd.read_parquet(ev / "predictions.parquet"),
+                      pd.read_parquet(ev / "predictions_2026.parquet")],
+                     ignore_index=True)  # fmt: skip
+    cal, _ = calibrate_goals_walk_forward(allp, rho, first=2019)
+    cal["date"] = pd.to_datetime(cal["date"]).dt.normalize()
+    prices = load_prices(cfg.raw_dir, list(cfg.leagues), range(2019, 2027))
+    m_all = cal.merge(prices, on=["league", "date", "home", "away"], how="left")
+    m, m26 = m_all[m_all["season"] <= 2025], m_all[m_all["season"] == 2026]
+    text, chosen = golden_search.run(m, m26, shuffles=args.shuffles, wide=args.wide)
+    out = cfg.reports_dir / ("golden_xg_wide" if args.wide else "golden_xg")
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "verdict.md").write_text(text, encoding="utf-8")
+    (out / "chosen.json").write_text(json.dumps(chosen, indent=2), encoding="utf-8")
+    print(text)
+    print(f"saved to {out}")
+
+
+def _odds_download(args: argparse.Namespace) -> None:
+    """ADR 0033: past Stake / Pinnacle / Bet365 prices from OddsPapi (resumes)."""
+    from football_edge.data import oddspapi
+
+    cfg = load_config(args.config)
+    raw = cfg.raw_dir / "oddspapi"
+    leagues = args.leagues.split(",") if args.leagues else None
+    try:
+        for line in oddspapi.download(raw, leagues):
+            print(line, flush=True)
+    except oddspapi.OddsPapiError as e:
+        raise SystemExit(f"OddsPapi: {e}") from e
+    used = oddspapi.used_this_month(raw / "quota.csv")
+    print(f"counted calls this month: {used} (our cap {oddspapi.MONTHLY_CAP}, plan 250)")
+
+
+def _fotmob_download(args: argparse.Namespace) -> None:
+    """ADR 0032 (second amendment): FotMob match xG, one page per finished match (resumes)."""
+    from football_edge.data import fotmob
+
+    cfg = load_config(args.config)
+    leagues = args.leagues.split(",") if args.leagues else None
+    seasons = list(range(args.first, args.last + 1))
+    try:
+        for line in fotmob.download(cfg.raw_dir / "fotmob", seasons, leagues):
+            print(line, flush=True)
+    except fotmob.FotMobError as e:
+        raise SystemExit(f"FotMob download failed: {e}") from e
+
+
+def _xg_test(args: argparse.Namespace) -> None:
+    """ADR 0032: the pre-registered xG test against the live model (long: hours)."""
+    from football_edge.data import understat
+    from football_edge.evaluation.xg_test import run
+
+    cfg = load_config(args.config)
+    matches = load_matches(cfg)
+    sources = understat.read_sources(cfg.raw_dir)
+    table, cover = understat.xg_table(sources, matches, last_season=2024)
+    print(run(understat.attach(matches, table), cover, cfg.models["dixon_coles"],
+              cfg.reports_dir, cfg.evaluation.min_train_matches))  # fmt: skip
+
+
 def _promoted_spread(args: argparse.Namespace) -> None:
     """ADR 0026 (promoted teams) and ADR 0027 (less spread) against the live model."""
     import pandas as pd
@@ -814,7 +923,7 @@ def _challenge_all(args: argparse.Namespace) -> None:
     level = 1 - 0.05 / 8
     m = matches.reset_index(drop=True)
     week = (m["date"] - pd.to_timedelta(m["date"].dt.dayofweek, unit="D")).dt.strftime("%Y-%m-%d")
-    block = (m["league"].astype(str) + "|" + week)
+    block = m["league"].astype(str) + "|" + week
 
     def losses(p: pd.DataFrame, rows: np.ndarray) -> pd.DataFrame:
         return match_losses(p.assign(goals_home=m.loc[rows, "FTHG"].to_numpy(int),
@@ -949,6 +1058,7 @@ def _build_confidence(args: argparse.Namespace) -> None:
     summary = table.groupby(["source", "market", "label"])["n"].sum().unstack(fill_value=0)
     print(summary.to_string())
     print(f"saved to {out / 'track_record.csv'}")
+
 
 def _simulate(args: argparse.Namespace) -> None:
     import pandas as pd
@@ -1444,6 +1554,29 @@ def _print_scorecard(cfg: Any) -> None:
             print(f"  {p['file']} {p['taken_at']}: {p['what']}")
 
 
+def _refresh_xg(cfg: Any) -> None:
+    """Daily (ADR 0032): this season's new FotMob matches, then the xG table. Failures are
+    reported and the run carries on with the table it has."""
+    from football_edge.data import fotmob, understat, xg
+
+    if not xg.enabled(cfg):
+        return
+    import pandas as pd
+
+    season = understat.current_season()
+    try:
+        for line in fotmob.download(cfg.raw_dir / "fotmob", [season], log=lambda *_: None):
+            print(f"FotMob {line}")
+    except (Exception, SystemExit) as e:  # keep going with the matches we have
+        print(f"FotMob download failed, carrying on: {e}")
+    try:
+        _, rep = xg.build(cfg, pd.read_parquet(cfg.matches_path))
+        print(f"xG table rebuilt; {season}/{season % 100 + 1:02d} coverage "
+              f"{rep['coverage_by_season'].get(season, 0.0):.1%}")  # fmt: skip
+    except (Exception, SystemExit) as e:
+        print(f"xG table not rebuilt, using the saved one: {e}")
+
+
 def _daily(args: argparse.Namespace) -> None:
     """The morning run: fresh results and schedule, log every prediction before kickoff,
     grade what has been played, settle the golden-call logs."""
@@ -1453,6 +1586,7 @@ def _daily(args: argparse.Namespace) -> None:
             _update(args)
         except (Exception, SystemExit) as e:  # keep going: logging still works on old data
             print(f"update failed, carrying on with the data we have: {e}")
+        _refresh_xg(cfg)
     n = _snapshot_now(cfg)
     print(f"logged {n['predictions']} prediction rows and {n['slips']} desk slip rows")
     try:
@@ -1587,10 +1721,17 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--both", action="store_true", help="every window in both periods, best 2")
     p.add_argument("--bars", action="store_true", help="open-ended bars (X%% or more), best 2")
     p.add_argument("--above", type=float, help="with --by-league: windows from this up (0015: 0.5)")
-    p.add_argument("--shuffles", type=int, default=1,
-                   help="with --both: repeat the luck control this many times (e.g. 200)")
-    p.add_argument("--calibrated", action="store_true",
-                   help="search the calibrated chances the site shows (from 2019/20)")
+    p.add_argument(
+        "--shuffles",
+        type=int,
+        default=1,
+        help="with --both: repeat the luck control this many times (e.g. 200)",
+    )
+    p.add_argument(
+        "--calibrated",
+        action="store_true",
+        help="search the calibrated chances the site shows (from 2019/20)",
+    )
     p.add_argument("--out", help="report folder under reports/ (default: by search type)")
     p.set_defaults(func=_window_search)
 
@@ -1653,6 +1794,39 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("promoted-spread", help="promoted teams and goal spread (0026, 0027)")
     p.set_defaults(func=_promoted_spread)
+
+    p = sub.add_parser("xg-download", help="download Understat match xG (ADR 0032)")
+    p.add_argument("--leagues", help="comma list, e.g. E0,I1 (default: all five)")
+    p.add_argument("--first", type=int, default=2014, help="first season (start year)")
+    p.add_argument("--force", action="store_true", help="download past seasons again")
+    p.add_argument(
+        "--archive",
+        action="store_true",
+        help="the worldfootballR archive of Understat on GitHub (2014/15-2024/25)",
+    )
+    p.set_defaults(func=_xg_download)
+
+    p = sub.add_parser("golden-search", help="golden bars on the xG model (ADR 0033)")
+    p.add_argument("--shuffles", type=int, default=200, help="luck-control shuffles")
+    p.add_argument("--wide", action="store_true", help="amendment 1: from 40%%, any width, 50+")
+    p.add_argument("--rho", type=float, help="default: the goals model's rho, refitted")
+    p.set_defaults(func=_golden_search)
+
+    p = sub.add_parser("build-xg", help="rebuild the live xG table (ADR 0032)")
+    p.set_defaults(func=_build_xg)
+
+    p = sub.add_parser("odds-download", help="past Stake/Pinnacle/Bet365 prices (ADR 0033)")
+    p.add_argument("--leagues", help="comma list, e.g. E0,I1 (default: all five)")
+    p.set_defaults(func=_odds_download)
+
+    p = sub.add_parser("fotmob-download", help="FotMob match xG (ADR 0032; resumes)")
+    p.add_argument("--first", type=int, default=2023, help="first season (start year)")
+    p.add_argument("--last", type=int, default=2026, help="last season (start year)")
+    p.add_argument("--leagues", help="comma list, e.g. E0,I1 (default: all five)")
+    p.set_defaults(func=_fotmob_download)
+
+    p = sub.add_parser("xg-test", help="xG challengers vs the live model (ADR 0032; hours)")
+    p.set_defaults(func=_xg_test)
 
     p = sub.add_parser("tennis-check", help="tennis surface Elo test (ADR 0030)")
     p.set_defaults(func=_tennis_check)

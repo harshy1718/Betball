@@ -87,3 +87,13 @@ def test_per_league_window_and_ou_bar_and_flags(tmp_path):
     res = pd.DataFrame({"league": "E0", "date": pd.to_datetime(["2026-11-21"]),
                         "home": ["C"], "away": ["D"], "FTHG": [1], "FTAG": [1]})  # fmt: skip
     assert list(golden.settle(path, res)["won"]) == [True]  # 2 goals: under wins
+
+
+def test_paused_bars_pick_nothing() -> None:
+    fc = pd.DataFrame([{"league": "E0", "date": "2026-12-06", "home": "A", "away": "B",
+                        "p_h": 0.62, "p_d": 0.22, "p_a": 0.16, "p_over25": 0.53}])  # fmt: skip
+    gb = {"leagues": ["E0"], "lo": 0.60, "hi": 0.64}
+    go = {"leagues": ["E0"], "lo": 0.51, "hi": 0.56}
+    assert len(golden.golden_picks(fc, gb)) == 1 and len(golden.ou_picks(fc, go)) == 1
+    assert golden.golden_picks(fc, {**gb, "paused": True}).empty
+    assert golden.ou_picks(fc, {**go, "paused": True}).empty

@@ -179,6 +179,9 @@ def load_matches(cfg: Config, features: bool = False) -> pd.DataFrame:
     """
     df = pd.read_parquet(cfg.matches_path)
     validate_matches(df)
+    from football_edge.data.xg import attach_live  # ADR 0032: xG for the goals model
+
+    df = attach_live(cfg, df)
     if features:
         path = cfg.processed_dir / "features.parquet"
         if not path.exists():

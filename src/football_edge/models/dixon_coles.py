@@ -92,6 +92,9 @@ class DixonColesParams:
     # ADR 0026 B: strength of the pull towards the promoted prior for teams promoted this
     # season, as a share of `ridge` (1.0 = same as everyone, the locked model).
     promoted_pull: float = 1.0
+    # ADR 0032: share of the learning target taken from xG-based goals (match xG x the league's
+    # goals per xG). Needs HXG / AXG columns (data/understat.py). 0 = off (the locked model).
+    xg_weight: float = 0.0
 
     @classmethod
     def from_dict(cls, d: dict[str, Any]) -> DixonColesParams:
@@ -270,6 +273,8 @@ class DixonColes:
 
     def _targets(self, df: pd.DataFrame, x: IntArr, y: IntArr) -> tuple[FloatArr, FloatArr]:
         """Goals, or a blend of goals and shot-based goals, per side of each match."""
+        if self.params.xg_weight > 0.0:
+            return self._targets_xg(df, x, y)
         sw = self.params.shots_weight
         xf, yf = x.astype(np.float64), y.astype(np.float64)
         if sw == 0.0 or not {"HST", "AST"} <= set(df.columns):
@@ -285,6 +290,36 @@ class DixonColes:
         tx = np.where(ok, (1 - sw) * xf + sw * np.nan_to_num(hst) * rate, xf)
         ty = np.where(ok, (1 - sw) * yf + sw * np.nan_to_num(ast) * rate, yf)
         return tx, ty
+
+    def _targets_xg(self, df: pd.DataFrame, x: IntArr, y: IntArr) -> tuple[FloatArr, FloatArr]:
+        """ADR 0032: goals, shot-based goals and xG-based goals blended per side. A part a match
+        lacks (no shots or no xG) gives its share to goals."""
+        sw, xw = self.params.shots_weight, self.params.xg_weight
+        if sw < 0 or xw < 0 or sw + xw > 1.0 + 1e-12:
+            raise ValueError("shots_weight and xg_weight must be >= 0 and add up to at most 1")
+        xf, yf = x.astype(np.float64), y.astype(np.float64)
+        goals = df["FTHG"].to_numpy(dtype=np.float64) + df["FTAG"].to_numpy(dtype=np.float64)
+
+        def part(hc: str, ac: str, w: float) -> tuple[FloatArr, FloatArr]:
+            if w == 0.0 or not {hc, ac} <= set(df.columns):
+                return w * xf, w * yf
+            h = pd.to_numeric(df[hc], errors="coerce").to_numpy(dtype=np.float64)
+            a = pd.to_numeric(df[ac], errors="coerce").to_numpy(dtype=np.float64)
+            ok = ~(np.isnan(h) | np.isnan(a))
+            conv = {}
+            for lg, idx in pd.Series(np.flatnonzero(ok)).groupby(df["league"].to_numpy()[ok]):
+                i = idx.to_numpy()
+                total = h[i].sum() + a[i].sum()
+                conv[lg] = goals[i].sum() / total if total > 0 else 0.0
+            rate = df["league"].map(conv).fillna(0.0).to_numpy(dtype=np.float64)
+            px = np.where(ok, w * np.nan_to_num(h) * rate, w * xf)
+            py = np.where(ok, w * np.nan_to_num(a) * rate, w * yf)
+            return px, py
+
+        sx, sy = part("HST", "AST", sw)
+        gx, gy = part("HXG", "AXG", xw)
+        g = 1.0 - sw - xw
+        return g * xf + sx + gx, g * yf + sy + gy
 
     # ------------------------------------------------------------ head-to-head
     @staticmethod

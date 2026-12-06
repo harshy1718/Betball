@@ -323,7 +323,10 @@ class NoxService:
         st = self.cfg.staking
         bars = []
         gb = st.get("golden_bar") or {}
-        if gb:
+        paused = "Off: on the upgraded model, no window beat luck."
+        if gb.get("paused"):
+            bars.append({"kind": "win", "title": "Match winner", "text": paused})
+        elif gb:
             wins = " · ".join(
                 f"{LEAGUES.get(lg, lg)} {golden.winner_window(gb, lg)[0]:.0%}-"
                 f"{golden.winner_window(gb, lg)[1]:.0%}"
@@ -337,7 +340,9 @@ class NoxService:
                 }
             )
         go = st.get("golden_ou") or {}
-        if go:
+        if go.get("paused"):
+            bars.append({"kind": "ou", "title": "Over / under 2.5", "text": paused})
+        elif go:
             lgs = ", ".join(LEAGUES.get(x, x) for x in go.get("leagues") or []) or "all leagues"
             lo, hi = float(go.get("lo", 0.51)), float(go.get("hi", 0.56))
             bars.append(
