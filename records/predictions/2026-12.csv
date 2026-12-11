@@ -44996,3 +44996,480 @@ taken_at,match_id,league,kickoff_utc,home_key,away_key,market,sel,line,p,confide
 2026-12-10T16:37:41Z,sp1-20261214-espanol-celta,SP1,2026-12-14T20:00:00+00:00,Espanol,Celta,cards,under,4.5,0.4843,High,True,0.4707,1a59c1709a09+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
 2026-12-10T16:37:41Z,sp1-20261214-espanol-celta,SP1,2026-12-14T20:00:00+00:00,Espanol,Celta,cards,over,5.5,0.3573,High,True,0.3663,1a59c1709a09+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
 2026-12-10T16:37:41Z,sp1-20261214-espanol-celta,SP1,2026-12-14T20:00:00+00:00,Espanol,Celta,cards,under,5.5,0.6427,High,True,0.6337,1a59c1709a09+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,1x2,home,,0.3413,High,True,0.3643,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,1x2,draw,,0.2499,High,True,0.2234,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,1x2,away,,0.4088,High,True,0.4123,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,dc,1X,,0.5912,High,True,0.5877,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,dc,X2,,0.6587,High,True,0.6357,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,dc,12,,0.7501,High,True,0.7766,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ou25,over,2.5,0.6613,Medium,True,0.7104,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ou25,under,2.5,0.3387,Medium,True,0.2896,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,btts,yes,,0.6798,Medium,True,0.7098,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,btts,no,,0.3202,Medium,True,0.2902,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,over,0.5,0.9612,High,True,0.9712,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,under,0.5,0.0388,High,True,0.0288,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,over,1.5,0.8606,High,True,0.8850,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,under,1.5,0.1394,High,True,0.1150,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,over,3.5,0.4487,High,True,0.5007,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,under,3.5,0.5513,High,True,0.4993,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,over,4.5,0.2591,High,True,0.3080,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,under,4.5,0.7409,High,True,0.6920,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,over,0.5,0.8058,High,True,0.8310,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,under,0.5,0.1942,High,True,0.1690,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,over,1.5,0.4845,High,True,0.5305,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,under,1.5,0.5155,High,True,0.4695,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,over,2.5,0.2230,High,True,0.2634,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,under,2.5,0.7770,High,True,0.7366,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,over,0.5,0.8352,High,True,0.8501,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,under,0.5,0.1648,High,True,0.1499,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,over,1.5,0.5348,High,True,0.5655,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,under,1.5,0.4652,High,True,0.4345,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,over,2.5,0.2662,High,True,0.2956,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,under,2.5,0.7338,High,True,0.7044,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,home-1.5,,0.1703,High,True,0.1897,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,away+1.5,,0.8297,High,True,0.8103,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,away-1.5,,0.2199,High,True,0.2257,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,home+1.5,,0.7801,High,True,0.7743,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,home-2.5,,0.0685,High,True,0.0807,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,away+2.5,,0.9315,High,True,0.9193,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,away-2.5,,0.0962,High,True,0.1015,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hcp,home+2.5,,0.9038,High,True,0.8985,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,wtn,home,,0.1260,High,True,0.1212,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,wtn,away,,0.1554,High,True,0.1402,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,oddeven,odd,,0.4804,Low,False,0.4928,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,oddeven,even,,0.5196,Low,False,0.5072,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,over,5.5,0.1336,High,True,0.1664,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,goals,under,5.5,0.8664,High,True,0.8336,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,over,3.5,0.0821,High,True,0.1052,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_goals,under,3.5,0.9179,High,True,0.8948,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,over,3.5,0.1069,High,True,0.1249,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_goals,under,3.5,0.8931,High,True,0.8751,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,exact,0,,0.0388,High,True,0.0288,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,exact,1,,0.1006,High,True,0.0862,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,exact,2,,0.1993,High,True,0.1746,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,exact,3,,0.2126,High,True,0.2097,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,exact,4,,0.1896,High,True,0.1927,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,exact,5,,0.1255,High,True,0.1416,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,exact,6+,,0.1336,High,True,0.1664,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,range,0-1,,0.1394,High,True,0.1150,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,range,2-3,,0.4119,High,True,0.3843,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,range,4-5,,0.3151,High,True,0.3343,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,margin,home1,,0.1711,High,True,0.1746,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,margin,home2,,0.1018,High,True,0.1090,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,margin,home3+,,0.0685,High,True,0.0807,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,margin,away1,,0.1889,High,True,0.1866,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,margin,away2,,0.1236,High,True,0.1242,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,margin,away3+,,0.0962,High,True,0.1015,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_exact,0,,0.1942,High,True,0.1690,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_exact,1,,0.3213,High,True,0.3005,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_exact,2,,0.2615,High,True,0.2671,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,home_exact,3+,,0.2230,High,True,0.2634,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cs_home,yes,,0.1648,High,True,0.1499,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cs_home,no,,0.8352,High,True,0.8501,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_exact,0,,0.1648,High,True,0.1499,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_exact,1,,0.3003,High,True,0.2845,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_exact,2,,0.2686,High,True,0.2699,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,away_exact,3+,,0.2662,High,True,0.2956,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cs_away,yes,,0.1942,High,True,0.1690,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cs_away,no,,0.8058,High,True,0.8310,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_btts,home-yes,,0.2153,High,True,0.2432,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_btts,home-no,,0.1260,High,True,0.1212,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_ou,home-over,,0.2517,High,True,0.2827,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_ou,home-under,,0.0897,High,True,0.0817,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_btts,draw-yes,,0.2111,High,True,0.1946,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_btts,draw-no,,0.0388,High,True,0.0288,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_ou,draw-over,,0.1048,Low,True,0.1057,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_ou,draw-under,,0.1450,High,True,0.1177,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_btts,away-yes,,0.2534,High,True,0.2721,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_btts,away-no,,0.1554,High,True,0.1402,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_ou,away-over,,0.3048,High,True,0.3220,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,res_ou,away-under,,0.1040,High,True,0.0903,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ou_btts,over-yes,,0.5735,Low,True,0.6209,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ou_btts,over-no,,0.0878,High,True,0.0895,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ou_btts,under-yes,,0.1062,High,True,0.0889,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ou_btts,under-no,,0.2325,High,True,0.2007,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,dnb,home,,0.4550,Medium,True,0.4691,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,home-1,,0.2054,High,True,0.2298,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,home+1,,0.7289,Medium,True,0.7225,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,home-2,,0.0763,High,True,0.0906,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,home+2,,0.8902,High,True,0.8841,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,home-3,,0.0240,High,True,0.0304,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,home+3,,0.9625,High,True,0.9590,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,dnb,away,,0.5450,Medium,True,0.5309,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,away-1,,0.2711,Medium,True,0.2775,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,away+1,,0.7946,High,True,0.7702,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,away-2,,0.1098,High,True,0.1159,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,away+2,,0.9237,High,True,0.9094,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,away-3,,0.0375,High,True,0.0410,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,ahc,away+3,,0.9760,High,True,0.9696,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,atot,over,2,0.8259,High,True,0.8606,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,atot,under,2,0.1741,High,True,0.1394,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,atot,over,3,0.5699,High,True,0.6335,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,atot,under,3,0.4301,High,True,0.3665,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,atot,over,4,0.3197,Medium,True,0.3815,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,atot,under,4,0.6803,Medium,True,0.6185,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fh1x2,home,,0.2914,High,True,0.3064,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fh1x2,draw,,0.3724,High,True,0.3542,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fh1x2,away,,0.3361,High,True,0.3394,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhgoals,over,0.5,0.7732,High,True,0.7977,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhgoals,under,0.5,0.2268,High,True,0.2023,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhgoals,over,1.5,0.4399,High,True,0.4762,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhgoals,under,1.5,0.5601,High,True,0.5238,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhgoals,over,2.5,0.1891,High,True,0.2170,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhgoals,under,2.5,0.8109,High,True,0.7830,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhbtts,yes,,0.2783,High,True,0.3039,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,fhbtts,no,,0.7217,High,True,0.6961,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,sh1x2,home,,0.3163,High,True,0.3321,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,sh1x2,draw,,0.3212,High,True,0.3038,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,sh1x2,away,,0.3625,High,True,0.3641,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shgoals,over,0.5,0.8525,High,True,0.8732,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shgoals,under,0.5,0.1475,High,True,0.1268,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shgoals,over,1.5,0.5761,High,True,0.6147,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shgoals,under,1.5,0.4239,High,True,0.3853,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shgoals,over,2.5,0.3046,High,True,0.3433,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shgoals,under,2.5,0.6954,High,True,0.6567,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shbtts,yes,,0.3868,Medium,True,0.4174,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,shbtts,no,,0.6132,Medium,True,0.5826,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,H/H,,0.2008,High,True,0.2170,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,H/D,,0.0593,High,True,0.0555,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,H/A,,0.0314,High,True,0.0340,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,D/H,,0.1125,High,True,0.1156,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,D/D,,0.1304,High,True,0.1116,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,D/A,,0.1295,High,True,0.1269,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,A/H,,0.0281,High,True,0.0317,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,A/D,,0.0601,High,True,0.0563,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,htft,A/A,,0.2479,High,True,0.2514,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hsh,first,,0.2940,Low,False,0.2980,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hsh,second,,0.4739,Low,False,0.4856,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,hsh,equal,,0.2321,High,True,0.2165,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,bh_home,yes,,0.3050,High,True,0.3412,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,bh_home,no,,0.6950,High,True,0.6588,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,bh_away,yes,,0.3447,High,True,0.3700,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,bh_away,no,,0.6553,High,True,0.6300,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,score,1-1,,0.1062,Low,False,0.0889,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,score,1-2,,0.0834,Low,False,0.0811,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,score,2-1,,0.0757,Low,False,0.0760,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cards,over,3.5,0.6701,High,True,0.7595,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cards,under,3.5,0.3299,High,True,0.2405,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cards,over,4.5,0.4828,High,True,0.5914,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cards,under,4.5,0.5172,High,True,0.4086,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cards,over,5.5,0.3114,High,True,0.4172,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-frosinone-lazio,I1,2026-12-18T17:30:00+00:00,Frosinone,Lazio,cards,under,5.5,0.6886,High,True,0.5828,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,1x2,home,,0.8320,Low,True,0.8281,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,1x2,draw,,0.1123,High,True,0.1071,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,1x2,away,,0.0557,High,True,0.0648,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,dc,1X,,0.9443,High,True,0.9352,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,dc,X2,,0.1680,Low,True,0.1719,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,dc,12,,0.8877,High,True,0.8929,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ou25,over,2.5,0.7848,Low,True,0.8064,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ou25,under,2.5,0.2152,Low,True,0.1936,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,btts,yes,,0.5553,High,True,0.5925,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,btts,no,,0.4447,High,True,0.4075,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,over,0.5,0.9816,High,True,0.9851,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,under,0.5,0.0184,High,True,0.0149,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,over,1.5,0.9224,Low,True,0.9315,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,under,1.5,0.0776,Low,True,0.0685,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,over,3.5,0.6012,High,True,0.6283,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,under,3.5,0.3988,High,True,0.3717,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,over,4.5,0.4056,Low,True,0.4354,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,under,4.5,0.5944,Low,True,0.5646,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,over,0.5,0.9635,Low,True,0.9661,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,under,0.5,0.0365,Low,True,0.0339,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,over,1.5,0.8424,Medium,True,0.8514,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,under,1.5,0.1576,Medium,True,0.1486,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,over,2.5,0.6443,High,True,0.6573,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,under,2.5,0.3557,High,True,0.3427,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,over,0.5,0.5735,High,True,0.6115,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,under,0.5,0.4265,High,True,0.3885,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,over,1.5,0.2097,High,True,0.2442,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,under,1.5,0.7903,High,True,0.7558,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,over,2.5,0.0548,High,True,0.0706,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,under,2.5,0.9452,High,True,0.9294,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,home-1.5,,0.6704,Medium,True,0.6640,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,away+1.5,,0.3296,Medium,True,0.3360,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,away-1.5,,0.0161,High,True,0.0202,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,home+1.5,,0.9839,High,True,0.9798,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,home-2.5,,0.4738,Low,True,0.4681,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,away+2.5,,0.5262,Low,True,0.5319,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,away-2.5,,0.0036,High,True,0.0049,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hcp,home+2.5,,0.9964,High,True,0.9951,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,wtn,home,,0.4082,High,True,0.3736,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,wtn,away,,0.0182,High,True,0.0190,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,oddeven,odd,,0.4911,Low,False,0.4964,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,oddeven,even,,0.5089,Low,False,0.5036,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,over,5.5,0.2443,Low,True,0.2684,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,goals,under,5.5,0.7557,Low,True,0.7316,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,over,3.5,0.4258,Low,True,0.4383,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_goals,under,3.5,0.5742,Low,True,0.5617,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,over,3.5,0.0110,High,True,0.0158,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_goals,under,3.5,0.9890,High,True,0.9842,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,exact,0,,0.0184,High,True,0.0149,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,exact,1,,0.0593,High,True,0.0536,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,exact,2,,0.1376,Low,True,0.1251,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,exact,3,,0.1836,High,True,0.1781,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,exact,4,,0.1955,High,True,0.1929,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,exact,5,,0.1614,Low,True,0.1670,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,exact,6+,,0.2443,Low,True,0.2684,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,range,0-1,,0.0776,Low,True,0.0685,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,range,2-3,,0.3212,Low,True,0.3033,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,range,4-5,,0.3569,Low,True,0.3599,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,margin,home1,,0.1616,High,True,0.1641,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,margin,home2,,0.1966,High,True,0.1959,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,margin,home3+,,0.4738,Low,True,0.4681,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,margin,away1,,0.0396,Medium,True,0.0446,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,margin,away2,,0.0125,High,True,0.0153,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,margin,away3+,,0.0036,High,True,0.0049,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_exact,0,,0.0365,Low,True,0.0339,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_exact,1,,0.1210,Low,True,0.1147,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_exact,2,,0.1981,High,True,0.1941,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,home_exact,3+,,0.6443,Low,True,0.6573,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cs_home,yes,,0.4265,High,True,0.3885,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cs_home,no,,0.5735,High,True,0.6115,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_exact,0,,0.4265,High,True,0.3885,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_exact,1,,0.3637,High,True,0.3673,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_exact,2,,0.1549,High,True,0.1736,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,away_exact,3+,,0.0548,High,True,0.0706,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cs_away,yes,,0.0365,Low,True,0.0339,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cs_away,no,,0.9635,Low,True,0.9661,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_btts,home-yes,,0.4238,Low,True,0.4545,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_btts,home-no,,0.4082,Medium,True,0.3736,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_ou,home-over,,0.6999,Low,True,0.7099,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_ou,home-under,,0.1321,High,True,0.1183,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_btts,draw-yes,,0.0940,Medium,True,0.0922,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_btts,draw-no,,0.0184,High,True,0.0149,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_ou,draw-over,,0.0454,High,True,0.0484,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_ou,draw-under,,0.0669,Medium,True,0.0587,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_btts,away-yes,,0.0375,High,True,0.0458,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_btts,away-no,,0.0182,High,True,0.0190,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_ou,away-over,,0.0394,High,True,0.0482,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,res_ou,away-under,,0.0163,High,True,0.0166,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ou_btts,over-yes,,0.5068,High,True,0.5487,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ou_btts,over-no,,0.2780,Low,True,0.2578,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ou_btts,under-yes,,0.0485,Low,True,0.0438,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ou_btts,under-no,,0.1667,Low,True,0.1497,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,dnb,home,,0.9373,Medium,True,0.9274,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,home-1,,0.7996,Low,True,0.7944,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,home+1,,0.9832,High,True,0.9789,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,home-2,,0.5897,Low,True,0.5821,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,home+2,,0.9964,High,True,0.9950,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,home-3,,0.3571,Low,True,0.3519,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,home+3,,0.9994,High,True,0.9990,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,dnb,away,,0.0627,Medium,True,0.0726,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,away-1,,0.0168,High,True,0.0211,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,away+1,,0.2004,Low,True,0.2056,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,away-2,,0.0036,High,True,0.0050,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,away+2,,0.4103,Low,True,0.4179,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,away-3,,0.0006,High,True,0.0010,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,ahc,away+3,,0.6429,Low,True,0.6481,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,atot,over,2,0.9100,Low,True,0.9217,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,atot,under,2,0.0900,Low,True,0.0783,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,atot,over,3,0.7364,High,True,0.7645,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,atot,under,3,0.2636,High,True,0.2355,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,atot,over,4,0.5042,Low,True,0.5395,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,atot,under,4,0.4958,Low,True,0.4605,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fh1x2,home,,0.6506,Low,True,0.6459,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fh1x2,draw,,0.2572,Medium,True,0.2535,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fh1x2,away,,0.0922,Medium,True,0.1006,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhgoals,over,0.5,0.8440,Medium,True,0.8550,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhgoals,under,0.5,0.1560,Medium,True,0.1450,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhgoals,over,1.5,0.5564,High,True,0.5759,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhgoals,under,1.5,0.4436,High,True,0.4241,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhgoals,over,2.5,0.2870,Low,True,0.3052,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhgoals,under,2.5,0.7130,Low,True,0.6948,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhbtts,yes,,0.2448,High,True,0.2687,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,fhbtts,no,,0.7552,High,True,0.7313,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,sh1x2,home,,0.7053,Low,True,0.6996,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,sh1x2,draw,,0.2081,Medium,True,0.2056,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,sh1x2,away,,0.0866,Medium,True,0.0948,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shgoals,over,0.5,0.8996,High,True,0.9085,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shgoals,under,0.5,0.1004,High,True,0.0915,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shgoals,over,1.5,0.6723,Low,True,0.6915,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shgoals,under,1.5,0.3277,Low,True,0.3085,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shgoals,over,2.5,0.4074,Low,True,0.4296,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shgoals,under,2.5,0.5926,Low,True,0.5704,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shbtts,yes,,0.3168,High,True,0.3455,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,shbtts,no,,0.6832,High,True,0.6545,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,H/H,,0.6186,Low,True,0.6129,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,H/D,,0.0266,High,True,0.0264,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,H/A,,0.0054,High,True,0.0067,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,D/H,,0.1775,High,True,0.1760,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,D/D,,0.0592,High,True,0.0543,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,D/A,,0.0205,High,True,0.0232,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,A/H,,0.0359,High,True,0.0392,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,A/D,,0.0266,High,True,0.0264,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,htft,A/A,,0.0297,High,True,0.0350,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hsh,first,,0.3144,Low,False,0.3161,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hsh,second,,0.4821,Low,False,0.4873,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,hsh,equal,,0.2035,High,True,0.1966,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,bh_home,yes,,0.6496,High,True,0.6597,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,bh_home,no,,0.3504,High,True,0.3403,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,bh_away,yes,,0.1187,High,True,0.1403,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,bh_away,no,,0.8813,High,True,0.8597,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,score,3-0,,0.0934,Low,False,0.0851,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,score,2-0,,0.0837,Low,False,0.0754,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,score,3-1,,0.0790,Low,False,0.0804,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cards,over,3.5,0.4794,High,True,0.4447,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cards,under,3.5,0.5206,High,True,0.5553,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cards,over,4.5,0.2999,High,True,0.2660,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cards,under,4.5,0.7001,High,True,0.7340,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cards,over,5.5,0.1686,High,True,0.1416,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,d1-20261218-bayern-munich-werder-bremen,D1,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,cards,under,5.5,0.8314,High,True,0.8584,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,1x2,home,,0.0891,High,True,0.1099,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,1x2,draw,,0.1678,High,True,0.1703,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,1x2,away,,0.7432,Medium,True,0.7198,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,dc,1X,,0.2568,Medium,True,0.2802,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,dc,X2,,0.9109,High,True,0.8901,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,dc,12,,0.8322,High,True,0.8297,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ou25,over,2.5,0.6566,Medium,True,0.6486,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ou25,under,2.5,0.3434,Medium,True,0.3514,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,btts,yes,,0.5205,High,True,0.5361,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,btts,no,,0.4795,High,True,0.4639,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,over,0.5,0.9611,High,True,0.9615,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,under,0.5,0.0389,High,True,0.0385,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,over,1.5,0.8558,High,True,0.8493,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,under,1.5,0.1442,High,True,0.1507,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,over,3.5,0.4417,High,True,0.4286,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,under,3.5,0.5583,High,True,0.5714,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,over,4.5,0.2547,High,True,0.2448,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,under,4.5,0.7453,High,True,0.7552,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,over,0.5,0.5583,Medium,True,0.5824,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,under,0.5,0.4417,Medium,True,0.4176,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,over,1.5,0.1963,Medium,True,0.2178,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,under,1.5,0.8037,Medium,True,0.7822,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,over,2.5,0.0490,Medium,True,0.0585,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,under,2.5,0.9510,Medium,True,0.9415,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,over,0.5,0.9233,Medium,True,0.9152,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,under,0.5,0.0767,Medium,True,0.0848,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,over,1.5,0.7260,High,True,0.7059,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,under,1.5,0.2740,High,True,0.2941,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,over,2.5,0.4753,Low,True,0.4477,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,under,2.5,0.5247,Low,True,0.5523,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,home-1.5,,0.0262,High,True,0.0343,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,away+1.5,,0.9738,High,True,0.9657,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,away-1.5,,0.5350,Medium,True,0.5008,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,home+1.5,,0.4650,Medium,True,0.4992,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,home-2.5,,0.0058,High,True,0.0081,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,away+2.5,,0.9942,High,True,0.9919,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,away-2.5,,0.3244,Low,True,0.2914,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hcp,home+2.5,,0.6756,Low,True,0.7086,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,wtn,home,,0.0378,High,True,0.0463,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,wtn,away,,0.4028,High,True,0.3791,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,oddeven,odd,,0.4861,Low,False,0.4932,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,oddeven,even,,0.5139,Low,False,0.5068,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,over,5.5,0.1297,High,True,0.1220,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,goals,under,5.5,0.8703,High,True,0.8780,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,over,3.5,0.0094,High,True,0.0122,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_goals,under,3.5,0.9906,High,True,0.9878,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,over,3.5,0.2602,Low,True,0.2354,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_goals,under,3.5,0.7398,Low,True,0.7646,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,exact,0,,0.0389,High,True,0.0385,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,exact,1,,0.1054,High,True,0.1122,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,exact,2,,0.1991,High,True,0.2007,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,exact,3,,0.2149,High,True,0.2201,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,exact,4,,0.1870,High,True,0.1838,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,exact,5,,0.1250,High,True,0.1228,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,exact,6+,,0.1297,High,True,0.1220,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,range,0-1,,0.1442,High,True,0.1507,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,range,2-3,,0.4141,High,True,0.4208,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,range,4-5,,0.3120,High,True,0.3065,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,margin,home1,,0.0629,Medium,True,0.0755,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,margin,home2,,0.0204,High,True,0.0262,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,margin,home3+,,0.0058,High,True,0.0081,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,margin,away1,,0.2082,High,True,0.2190,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,margin,away2,,0.2106,Medium,True,0.2094,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,margin,away3+,,0.3244,Low,True,0.2914,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_exact,0,,0.4417,Medium,True,0.4176,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_exact,1,,0.3620,High,True,0.3647,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_exact,2,,0.1473,Medium,True,0.1592,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,home_exact,3+,,0.0490,Medium,True,0.0585,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cs_home,yes,,0.0767,Medium,True,0.0848,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cs_home,no,,0.9233,Medium,True,0.9152,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_exact,0,,0.0767,Medium,True,0.0848,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_exact,1,,0.1973,Low,True,0.2093,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_exact,2,,0.2508,High,True,0.2582,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,away_exact,3+,,0.4753,Low,True,0.4477,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cs_away,yes,,0.4417,Medium,True,0.4176,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cs_away,no,,0.5583,Medium,True,0.5824,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_btts,home-yes,,0.0513,High,True,0.0636,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_btts,home-no,,0.0378,Medium,True,0.0463,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_ou,home-over,,0.0548,High,True,0.0685,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_ou,home-under,,0.0342,Medium,True,0.0414,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_btts,draw-yes,,0.1289,High,True,0.1318,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_btts,draw-no,,0.0389,High,True,0.0385,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_ou,draw-over,,0.0504,High,True,0.0524,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_ou,draw-under,,0.1174,High,True,0.1179,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_btts,away-yes,,0.3403,Medium,True,0.3407,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_btts,away-no,,0.4028,Low,True,0.3791,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_ou,away-over,,0.5514,Low,True,0.5277,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,res_ou,away-under,,0.1918,High,True,0.1921,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ou_btts,over-yes,,0.4420,High,True,0.4567,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ou_btts,over-no,,0.2146,Medium,True,0.1919,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ou_btts,under-yes,,0.0785,High,True,0.0794,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ou_btts,under-no,,0.2649,High,True,0.2720,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,dnb,home,,0.1070,Low,True,0.1324,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,home-1,,0.0279,Medium,True,0.0372,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,home+1,,0.3244,Low,True,0.3588,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,home-2,,0.0059,High,True,0.0083,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,home+2,,0.5890,Low,True,0.6314,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,home-3,,0.0010,High,True,0.0016,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,home+3,,0.8018,Low,True,0.8317,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,dnb,away,,0.8930,Low,True,0.8676,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,away-1,,0.6756,Low,True,0.6412,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,away+1,,0.9721,Medium,True,0.9628,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,away-2,,0.4110,Low,True,0.3686,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,away+2,,0.9941,High,True,0.9917,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,away-3,,0.1982,Low,True,0.1683,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,ahc,away+3,,0.9990,High,True,0.9984,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,atot,over,2,0.8199,High,True,0.8115,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,atot,under,2,0.1801,High,True,0.1885,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,atot,over,3,0.5626,High,True,0.5495,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,atot,under,3,0.4374,High,True,0.4505,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,atot,over,4,0.3133,Medium,True,0.2999,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,atot,under,4,0.6867,Medium,True,0.7001,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fh1x2,home,,0.1151,Medium,True,0.1287,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fh1x2,draw,,0.3304,High,True,0.3393,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fh1x2,away,,0.5545,Low,True,0.5320,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhgoals,over,0.5,0.7709,High,True,0.7666,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhgoals,under,0.5,0.2291,High,True,0.2334,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhgoals,over,1.5,0.4364,High,True,0.4285,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhgoals,under,1.5,0.5636,High,True,0.5715,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhgoals,over,2.5,0.1867,High,True,0.1806,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhgoals,under,2.5,0.8133,High,True,0.8194,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhbtts,yes,,0.2025,High,True,0.2088,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,fhbtts,no,,0.7975,High,True,0.7912,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,sh1x2,home,,0.1150,Medium,True,0.1304,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,sh1x2,draw,,0.2689,High,True,0.2779,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,sh1x2,away,,0.6162,Low,True,0.5917,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shgoals,over,0.5,0.8499,High,True,0.8468,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shgoals,under,0.5,0.1501,High,True,0.1532,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shgoals,over,1.5,0.5705,High,True,0.5623,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shgoals,under,1.5,0.4295,High,True,0.4377,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shgoals,over,2.5,0.2998,High,True,0.2916,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shgoals,under,2.5,0.7002,High,True,0.7084,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shbtts,yes,,0.2845,High,True,0.2936,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,shbtts,no,,0.7155,High,True,0.7064,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,H/H,,0.0467,Low,True,0.0582,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,H/D,,0.0351,High,True,0.0359,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,H/A,,0.0334,High,True,0.0346,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,D/H,,0.0351,Medium,True,0.0427,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,D/D,,0.0972,High,True,0.0979,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,D/A,,0.1981,High,True,0.1987,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,A/H,,0.0073,High,True,0.0090,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,A/D,,0.0355,High,True,0.0364,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,htft,A/A,,0.5117,Low,True,0.4865,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hsh,first,,0.2961,Low,False,0.2977,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hsh,second,,0.4735,Low,False,0.4742,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,hsh,equal,,0.2304,High,True,0.2282,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,bh_home,yes,,0.1098,High,True,0.1230,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,bh_home,no,,0.8902,High,True,0.8770,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,bh_away,yes,,0.5165,Medium,True,0.4953,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,bh_away,no,,0.4835,Medium,True,0.5047,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,score,0-2,,0.1100,Low,False,0.1078,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,score,0-3,,0.0953,Low,False,0.0887,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,score,1-2,,0.0890,Low,False,0.0941,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cards,over,3.5,0.4239,High,True,0.3633,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cards,under,3.5,0.5761,High,True,0.6367,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cards,over,4.5,0.2415,High,True,0.1931,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cards,under,4.5,0.7585,High,True,0.8069,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cards,over,5.5,0.1203,High,True,0.0892,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
+2026-12-11T23:14:23Z,i1-20261218-lecce-inter,I1,2026-12-18T19:45:00+00:00,Lecce,Inter,cards,under,5.5,0.8797,High,True,0.9108,a9d7c4bf9538+dirty,4155a531a7e6e7ca,1e0dbfbefc9c542a
